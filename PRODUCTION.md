@@ -26,9 +26,12 @@ Audience: English speakers, mainly UK, Denmark, Norway, Switzerland, Germany.
 5. `python3 r.py still out.jpg 0 5 10` draws test frames; `python3 r.py render 0 1 2 3 4 5 6 7` renders the scenes.
 6. Join the scenes with ffmpeg concat (`-c:v copy`) and add `mix.wav` with `loudnorm=I=-14:TP=-1.5`.
 
+New episodes import the shared kit in `studio/dozbert.py`; see `episodes/002-earth-stops/r.py`.
+
 `brand/kit.py` redraws the logo and banner; run it beside `r.py` and `meta.json`.
 
 ## Episodes
 | # | Title | Status |
 |---|---|---|
-| 001 | What Happens If You Don't Sleep for 11 Days? | Video ready |
+| 001 | What Happens If You Don't Sleep for 11 Days? | Scheduled 29 Dec 2026, 00:00 WIB |
+| 002 | What If Earth Stopped Spinning for 1 Second? | Video ready, planned 31 Dec 2026, 00:00 WIB |

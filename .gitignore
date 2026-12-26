@@ -1,0 +1,7 @@
+*.mp4
+!videos/*.mp4
+mix.wav
+l.txt
+s.jpg
+chk.jpg
+__pycache__/
