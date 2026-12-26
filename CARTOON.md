@@ -58,3 +58,12 @@ After publishing, read the audience retention and write down where people leave.
 6. **After 3 days and 300 views, for each video:** views, average share watched, click rate if available, countries, traffic sources, and the second where people leave. Below that, write "not enough data" and do not guess.
 7. **Compare the 6 Shorts:** the best scene decides the kind of joke for the next episode. Write one dated line with the lesson and the number behind it.
 8. Show the numbers and the lesson on the "Mesin Dozbert" page and in the weekly report.
+
+## Reading the numbers: problem and fix
+Fill `machine/insights` in the monitor page every week: `source`, `best`, `dropAt`, `ctr` (percent, only if a report or the owner gives it), `avgPct`, `usShare`, `lesson`, and `fixes` (at most 5: `problem`, `fix`, `done`). Name the video and the number behind each problem.
+- **Shown often, clicked little:** new thumbnail and title first, same video.
+- **Clicked, but people leave in the first 30 seconds:** the opening is slow or does not match the title. Change the next opening.
+- **People leave at one spot in the middle:** find the scene, name the reason (too long, unclear, repeated joke), avoid it next time.
+- **Shorts watched, long video not:** the bridge is weak. Point the Short at the full story and set the related video.
+- **Hardly shown at all:** too early or too little data. Keep the rhythm, change one thing at a time.
+One change per episode, so it stays clear what helped.
