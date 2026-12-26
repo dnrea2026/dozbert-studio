@@ -67,3 +67,11 @@ Fill `machine/insights` in the monitor page every week: `source`, `best`, `dropA
 - **Shorts watched, long video not:** the bridge is weak. Point the Short at the full story and set the related video.
 - **Hardly shown at all:** too early or too little data. Keep the rhythm, change one thing at a time.
 One change per episode, so it stays clear what helped.
+
+## What episode 2 taught (27 Dec 2026)
+- Look at a contact sheet of the finished pieces (one picture per 1.5 s) before joining them. It showed two weak shots that single stills had not: a chase past an empty wall, and three characters hidden behind each other.
+- Anything stuck to a character (paint, snow, foam, soot) is reset at the start of every place, because pieces are rendered separately.
+- Upright Shorts are framed by naming the characters that must stay in view; the camera distance follows from that.
+- Never edit a scene file in place while a render is running. Write a copy and swap it in, or test in a second folder.
+- Cloth over sleepers: raise it over each body, and pull it away before they stand up.
+- Time for 8 minutes with two processors: about 3 hours for the film and 1 hour for six Shorts.
