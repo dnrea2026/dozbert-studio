@@ -1,10 +1,10 @@
 # Dozbert What If: production guide
 
 Channel: https://www.youtube.com/@dozbertwhatif
-Audience: English speakers, mainly UK, Denmark, Norway, Switzerland, Germany.
+Audience: United States first, then other English speakers. Topic choice, hooks, titles and learning from results: read `SEO.md`.
 
 ## Every Short
-- 1080x1920, 30 fps, 25 to 40 seconds, English narration, word-by-word captions.
+- 1080x1920, 30 fps, 22 to 38 seconds, American English narration with US units, word-by-word captions.
 - The strangest moment comes in the first 2 seconds. No greeting, no intro.
 - The last line leads back into the first one, so the video loops.
 - Dozbert (bean body, striped nightcap, tired eyes) is in every episode.
@@ -14,14 +14,14 @@ Audience: English speakers, mainly UK, Denmark, Norway, Switzerland, Germany.
 - No real people drawn, no brand logos, no copyrighted characters or music.
 
 ## Upload
-- Through Buffer (YouTube Shorts), one per 24 hours on the free plan. Slot: 00:00 Asia/Jakarta (18:00 in Central Europe, winter time).
+- Through Buffer (YouTube Shorts), one per 24 hours on the free plan. Slot: 00:00 Asia/Jakarta (noon in New York, winter time).
 - Not made for kids. Category 27 (Education) or 28 (Science & Technology).
-- Title: under 70 characters, a question, one emoji. Description: two short sentences and three hashtags.
+- Title, description and hashtags: SEO.md part 4. `python3 studio/seo.py episodes/NNN-name` must print OK.
 
 ## Build a new episode
 1. `bash studio/setup.sh` once per workspace.
 2. Make `episodes/NNN-short-name/` with three scripts. Each starts with `import sys;sys.path.insert(0,'../../studio')`.
-   - `tts.py`: `from voice import say; say([(scene, "text", speed, pause), ...])`. 7 to 10 scenes, speed 1.0 to 1.18, 75 to 95 words.
+   - `tts.py`: `from voice import say; say([(scene, "text", speed, pause), ...])`. 7 to 10 scenes, speed 1.0 to 1.18, 70 to 95 words.
      Write numbers the way they should be spoken if a digit form could be misread.
    - `r.py`: `from dozbert import *`, `T,LN,B=load()`, one function `sN(c,t,g)` per scene (t = time in the scene, g = time in the video),
      then `run(S,T,B,captions(LN,T,{...}))`. Follow `episodes/002-earth-stops/r.py`; the kit has guy (Dozbert), sheep, badge, rays, floor, txt, limb, zoom.

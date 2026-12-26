@@ -77,6 +77,18 @@ a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 <div><div class="num" id="queue">–</div><p>Menunggu tayang</p></div>
 </div></section>
 <style>
+.brain{padding-top:34px}.brain dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0}
+.brain dt{color:var(--soft);font-size:14px;font-weight:700}.brain dd{margin:0;font-size:clamp(20px,4vw,27px)}
+.brain p{margin:14px 0 0;max-width:68ch}
+@media(max-width:620px){.brain dl{grid-template-columns:1fr 1fr}}
+</style>
+<section class="wrap brain"><h2>Kecerdasan mesin</h2><dl>
+<div><dt>Sasaran</dt><dd class="num" id="bT">–</dd></div>
+<div><dt>Penonton dari sasaran</dt><dd class="num" id="bU">–</dd></div>
+<div><dt>Lanjut menonton</dt><dd class="num" id="bS">–</dd></div>
+<div><dt>Rata-rata ditonton</dt><dd class="num" id="bP">–</dd></div>
+</dl><p id="bL">Pelajaran pertama muncul setelah ada data tayang.</p></section>
+<style>
 .two{display:grid;grid-template-columns:3fr 2fr;gap:36px;padding-block:34px}
 @media(max-width:820px){.two{grid-template-columns:1fr}}
 ul{list-style:none;margin:0;padding:0}
@@ -155,6 +167,8 @@ const fail=t=>{if(!st){$('msg').textContent=t;$('state').textContent='Tidak ters
   const err=()=>fail('Data mesin tidak bisa dibaca saat ini.');
   db.doc('machine/status').onSnapshot(s=>{clearTimeout(timer);st=s.exists?s.data():null;drawState();if(st&&typeof st.subs==='number')$('subs').textContent=n(st.subs)},err);
   db.collection('episodes').onSnapshot(s=>{eps=s.docs.map(d=>d.data()).filter(e=>e&&e.slot);drawEps();tick()},err);
+  const pc=v=>typeof v==='number'?Math.round(v)+'%':'Belum ada';
+  db.doc('machine/insights').onSnapshot(s=>{if(!s.exists)return;const d=s.data();$('bT').textContent=d.target||'–';$('bU').textContent=pc(d.usShare);$('bS').textContent=pc(d.stayRate);$('bP').textContent=pc(d.avgPct);if(d.lesson)$('bL').textContent=d.lesson},()=>{});
   db.collection('runs').orderBy('at','desc').limit(14).onSnapshot(s=>{const u=$('runs');u.replaceChildren();if(!s.docs.length)u.append(el('li','muted','Belum ada catatan.'));
     for(const d of s.docs){const r=d.data(),li=el('li');li.append(el('time',0,day(new Date(r.at))),el('span',0,r.text));u.append(li)}},err);
 })();
