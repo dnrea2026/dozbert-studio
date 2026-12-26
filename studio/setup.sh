@@ -15,6 +15,6 @@ P
 fi
 B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 mkdir -p models
-[ -s models/m.onnx ] || curl -fsSL -o models/m.onnx $B/kokoro-v1.0.int8.onnx
+[ -s models/full.onnx ] || curl -fsSL -o models/full.onnx $B/kokoro-v1.0.onnx
 [ -s models/v.bin ] || curl -fsSL -o models/v.bin $B/voices-v1.0.bin
 fc-list | grep -i lilita; ls -la models; echo READY

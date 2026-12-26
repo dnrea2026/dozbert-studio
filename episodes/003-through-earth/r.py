@@ -145,7 +145,7 @@ def tuft(c,x,y):
     for d in(-34,-17,0,17,34):c.move_to(x+d*.4,y);c.line_to(x+d,y-62);c.set_line_width(15);c.set_line_cap(C.LINE_CAP_ROUND);c.set_source_rgb(*hx('2F8A3C'));c.stroke()
 def clipup(c,f):c.save();c.rectangle(-50,-400,1200,1640);ell(c,520,1240,223,50);c.clip();f();c.restore()
 def s7(c,t,g):
-    nz(c,t);sheep(c,170,1010,.95,t);hole(c,520,1240,230);t1=A(10)+2.35-B[7];u=t-t1        # t1: comes out as the voice says "New Zealand"
+    nz(c,t);sheep(c,170,1010,.95,t);hole(c,520,1240,230);t1=A(10)+2.25-B[7];u=t-t1        # t1: comes out as the voice says "New Zealand"
     pk=.75;y=1700-920*(1-(1-cl(u/pk))**2) if u<pk else 780+6*sin(t*5)
     q=g>A(11)+.75
     if u>0:clipup(c,lambda:guy(c,520,y,.92,t,tilt=pi+.05*sin(t*7),lid=0,pr=12 if q else 17,mouth='talk' if q else 'o',look=(0,0),blink=False,arms=((-200,-90+50*sin(t*23)),(200,-90-50*sin(t*23))) if q else((-190,40),(190,40))))

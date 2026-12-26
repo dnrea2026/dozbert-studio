@@ -22,6 +22,7 @@ Audience: United States first, then other English speakers. Topic choice, hooks,
 1. `bash studio/setup.sh` once per workspace.
 2. Make `episodes/NNN-short-name/` with three scripts. Each starts with `import sys;sys.path.insert(0,'../../studio')`.
    - `tts.py`: `from voice import say; say([(scene, "text", speed, pause), ...])`. 7 to 10 scenes, speed 1.0 to 1.18, 70 to 95 words.
+     The voice is fixed: Dozbert's warm storyteller, set in `studio/voice.py`. Do not change it without the owner. Use commas, '...', '?' and '!' to shape the tone; end statements with a full stop so the voice falls.
      Write numbers the way they should be spoken if a digit form could be misread.
    - `r.py`: `from dozbert import *`, `T,LN,B=load()`, one function `sN(c,t,g)` per scene (t = time in the scene, g = time in the video),
      then `run(S,T,B,captions(LN,T,{...}))`. Follow `episodes/002-earth-stops/r.py`; the kit has guy (Dozbert), sheep, badge, rays, floor, txt, limb, zoom.
