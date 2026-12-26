@@ -4,7 +4,7 @@ Take the strongest one that is not used yet, or a better one you find. Tick it w
 - [ ] What if you fell into a black hole?
 - [ ] What if all the bees vanished?
 - [ ] What if you lived on Mars for a year?
-- [ ] What if you fell through a tunnel across the whole Earth?
+- [x] What if you fell through a tunnel across the whole Earth?
 - [ ] What if everyone on Earth jumped at the same time?
 - [ ] What if the Sun went out for a day?
 - [ ] What if insects were the size of dogs?
