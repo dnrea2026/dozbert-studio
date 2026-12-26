@@ -19,3 +19,14 @@ Set by the owner on 26 Dec 2026. They apply to the long cartoons, not to the dai
 - **Episodes:** 1 "HIC!" (done, not uploaded). 2 "SLEEPWALKER" (story proposed, not started; wait for the owner's go-ahead).
 - **Richer props:** every place needs detailed props that take part in the joke, not decoration only. Aim for at least 8 different props per place, of which 3 or more move, break or get used.
 - **Update:** episode 1 was uploaded and scheduled for 26 Dec 2026, 21:00 WIB. The owner approved starting episode 2, "SLEEPWALKER", once episode 1 is live. Show it to the owner before any upload.
+
+## Hook, required in every episode (owner's request, 26 Dec 2026)
+1. **Second 0 to 3:** something absurd is already happening, close up and moving. No title card, no slow landscape, no sleeping character with nothing going on.
+2. **By second 8:** the problem is clear without words, and it is obvious that it will get worse.
+3. **Title:** at most 1.5 seconds, over moving action, after the first laugh.
+4. **Every 15 to 20 seconds:** a new place, a new surprise or a bigger version of the running gag.
+5. **Before each change of place:** end on an open question (a door opens, somebody falls out of frame).
+6. **Keep the promise** of the title and thumbnail in the first 10 seconds.
+7. **Ending:** last joke, then stop. No long credits.
+8. Check the first 10 seconds on their own, as stills and as a separate clip, before the full render.
+After publishing, read the audience retention and write down where people leave. Fix that in the next episode.
