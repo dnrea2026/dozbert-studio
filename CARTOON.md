@@ -47,3 +47,14 @@ After publishing, read the audience retention and write down where people leave.
 - 8 to 10 minutes needs about 16 to 20 places or clearly different corners, and a story in three acts: the problem, the disaster, the turn. If the jokes run out, make it shorter. Never fill time.
 - Episode 2, "SLEEPWALKER", is the first try at this length. Write down the real time spent on each step, then decide whether the pace can go up.
 - No recurring task yet. Set it up after episode 2 has shown that the method works.
+
+## SEO and learning, every week (owner's request, 26 Dec 2026)
+`SEO.md` was written for the "What if" Shorts. Its method still applies; its topics, facts and US units do not. For cartoons:
+1. **Before the story:** at most 3 YouTube searches (region US, last 90 days) for wordless and slapstick cartoons. Note which situations, lengths, titles and thumbnails do well on small channels. Copy the pattern, never the title, story or picture.
+2. **Title:** the funny situation first, in plain English, under about 60 characters before any extra words. No promise the video does not keep.
+3. **Thumbnail:** one big face with a strong emotion, one odd object, at most 2 words, readable at phone size. Make 3 versions and let the owner choose.
+4. **Description:** two lines about the story, a question for viewers, the no-dialogue line, 3 hashtags at most. Tags matter little.
+5. **Audience:** general, not made for kids, and the content must fit that. Check again for every episode.
+6. **After 3 days and 300 views, for each video:** views, average share watched, click rate if available, countries, traffic sources, and the second where people leave. Below that, write "not enough data" and do not guess.
+7. **Compare the 6 Shorts:** the best scene decides the kind of joke for the next episode. Write one dated line with the lesson and the number behind it.
+8. Show the numbers and the lesson on the "Mesin Dozbert" page and in the weekly report.
