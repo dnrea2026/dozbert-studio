@@ -14,21 +14,26 @@ Audience: English speakers, mainly UK, Denmark, Norway, Switzerland, Germany.
 - No real people drawn, no brand logos, no copyrighted characters or music.
 
 ## Upload
-- Private first. The owner reviews and publishes.
-- Not made for kids. Don't notify subscribers for tests.
+- Through Buffer (YouTube Shorts), one per 24 hours on the free plan. Slot: 00:00 Asia/Jakarta (18:00 in Central Europe, winter time).
+- Not made for kids. Category 27 (Education) or 28 (Science & Technology).
+- Title: under 70 characters, a question, one emoji. Description: two short sentences and three hashtags.
 
-## Build (run inside an episode folder)
-1. `pip install cairocffi kokoro-onnx soundfile opencv-python-headless`, plus ffmpeg.
-2. Font: Lilita One (npm `@fontsource/lilita-one`), converted to TTF in `~/.fonts`.
-3. Voice model: `kokoro-v1.0.int8.onnx` as `tts/m.onnx` and `voices-v1.0.bin` as `tts/v.bin`,
-   from github.com/thewh1teagle/kokoro-onnx, release `model-files-v1.0`. Voice: `am_michael`.
-4. `python3 tts.py` makes the narration, `python3 snd.py` the music and effects.
-5. `python3 r.py still out.jpg 0 5 10` draws test frames; `python3 r.py render 0 1 2 3 4 5 6 7` renders the scenes.
-6. Join the scenes with ffmpeg concat (`-c:v copy`) and add `mix.wav` with `loudnorm=I=-14:TP=-1.5`.
+## Build a new episode
+1. `bash studio/setup.sh` once per workspace.
+2. Make `episodes/NNN-short-name/` with three scripts. Each starts with `import sys;sys.path.insert(0,'../../studio')`.
+   - `tts.py`: `from voice import say; say([(scene, "text", speed, pause), ...])`. 7 to 10 scenes, speed 1.0 to 1.18, 75 to 95 words.
+     Write numbers the way they should be spoken if a digit form could be misread.
+   - `r.py`: `from dozbert import *`, `T,LN,B=load()`, one function `sN(c,t,g)` per scene (t = time in the scene, g = time in the video),
+     then `run(S,T,B,captions(LN,T,{...}))`. Follow `episodes/002-earth-stops/r.py`; the kit has guy (Dozbert), sheep, badge, rays, floor, txt, limb, zoom.
+     The WT argument gives long spoken numbers a bigger weight, e.g. `{'1670':30}`.
+   - `snd.py`: `from sound import *`, `from r import T,B,LN`, then `X=Mix(T); X.music(...); X.cuts(B); ...; X.finish()`. New chords, tempo and effects each time.
+3. `python3 tts.py`, then `python3 r.py still s.jpg 0 2 5 ...` with a frame from every scene. Look at the picture:
+   no text cut off or overlapping, captions (y about 1440) clear, every scene recognisable. Fix and look again.
+4. `python3 snd.py`, then `../../studio/build.sh Output_Name`. Look at a few frames of the finished file.
+5. The last frame should match the first one, and the last words should run into the first line.
 
-New episodes import the shared kit in `studio/dozbert.py`; see `episodes/002-earth-stops/r.py`.
-
-`brand/kit.py` redraws the logo and banner; run it beside `r.py` and `meta.json`.
+`brand/kit.py` redraws the logo and banner; run it beside episode 001's `r.py` and `meta.json`.
+`studio/monitor.html` is the source of the "Mesin Dozbert" monitor page.
 
 ## Episodes
 | # | Title | Status |
