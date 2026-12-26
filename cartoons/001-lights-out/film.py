@@ -1,6 +1,5 @@
 import sys;sys.path.insert(0,'../../studio')
 from toon import *
-from shots import Cam,post,at
 BX,BY=960,880;SX,SY=1180,640;WARM='FFCB66'
 EV={}                                             # scene -> [(time, sound, gain)] for snd.py
 def ev(i,*a):EV.setdefault(i,[]).extend(a)
@@ -181,10 +180,10 @@ def s6(c,t):
         if not got:ff(c,p,t,1.)
         else:firefly(c,p[0],p[1],.85,t,1,1 if sin(t*2)>0 else -1);glow(c,*p,330,'FFC83B',.5);glow(c,*p,110,'FFF6A0',.5);ting(c,1340,612,t-11.,1.1)
     stage(c,cam,t,w,[L(p,1.,560)],g,moon_=big,tree_=None,amb=(.42,.47,.86))
-    dx=0;c.save();cam.on(c,1.12);R=random.Random(3)
-    for i in range(58):
-        x=R.uniform(-300,2300);h=R.uniform(240,440)*(1-.45*sm((t-8.8)/.6));b=22*sin(t*1.3+i)+R.uniform(-40,40);w_=R.uniform(12,22);c.drawPath(path(('m',x-w_,1200),(x-w_*.3,1090-h*.6,x+b,1090-h),(x+w_,1090-h*.55,x+w_,1200),'z'),P('0B1030'))
-    c.restore()
+    dx=(cam.x-960)*1.9
+    R=random.Random(3)
+    for i in range(46):
+        x=(R.uniform(0,2300)-dx)%2300-190;h=R.uniform(240,440)*(1-.45*sm((t-8.8)/.6));b=22*sin(t*1.3+i)+R.uniform(-40,40);w_=R.uniform(12,22);c.drawPath(path(('m',x-w_,1090),(x-w_*.3,1090-h*.6,x+b,1090-h),(x+w_,1090-h*.55,x+w_,1090),'z'),P('0B1030'))
 ev(5,*[(i*.68+.05,'tip%d'%(i%4),.7) for i in range(10)],(7.,'rise',.3),(8.6,'inhale',.3),(9.,'jump',.7),(9.55,'clink',.6),(9.62,'pop',.6),(11.,'ting',.9),(10.2,'proud',.7))
 # 7 ---------------------------------------------------------------- jar at bedtime
 def s7(c,t):
@@ -382,7 +381,7 @@ def s10(c,t):
         if fill>0:glow(c,VX,VY-20,220+380*fill,'FFC04A',.5*fill)
     # sky drawn by hand: every star has its own trip
     def sk(c):
-        mx,my=cam.sky_pt(*mo)
+        inv=((mo[0]-cam.x)*cam.z+960,(mo[1]-cam.y)*cam.z+540);z=1+(cam.z-1)*.35;mx,my=(inv[0]-960)/z+960+(cam.x-960)*.35,(inv[1]-540)/z+540+(cam.y-540)*.35
         for i,(x,y,r,q) in enumerate(STARS):
             t0=14.4+(i*37%100)/100*4.6;u=(t-t0)/1.1
             if u<=0:a=.55+.45*sin(t*1.6+q);jx=2*sin(t*40+i)*sm((t-14)/1);c.drawCircle(x+jx,y,r,P('FFFFFF',a))
@@ -392,7 +391,7 @@ def s10(c,t):
         if gone<1:
             x=lerp(M[0],mx,gone)+8*wb*sin(t*37);y=lerp(M[1],my,gone)+8*wb*cos(t*31);a=atan2(my-M[1],mx-M[0]);st=.35*wb+1.3*sin(pi*cl(gone*1.1));moon(c,x-60*wb,y+20*wb,M[2]*(1-gone*.9),t,1,1+st,1/(1+st*.7),a*57.3)
     sky(c,0,0,1);c.save();cam.on(c,.35);sk(c);c.restore()
-    c.save();cam.far(c);hills(c,cam.x-960,cam.y-540,t);c.restore()
+    c.save();z=1+(cam.z-1)*.4;c.translate(W/2,H/2);c.scale(z,z);c.translate(-W/2,-H/2);hills(c,cam.x-960,cam.y-540,t);c.restore()
     am=mix((.50,.55,.92),(.30,.33,.62),sm((t-15)/4));c.saveLayer();c.save();cam.on(c);tree(c,-10,900,1.02,t,bend);ground(c,t);w(c);c.restore();c.saveLayer(None,skia.Paint(BlendMode=MOD));c.drawColor(I(am));c.save();cam.on(c)
     for x,y,r,k in(((*p,480,.95),) if not inn else())+((VX,VY-20,300+500*fill,.9*cl(fill*1.6)),):c.drawCircle(x,y,r,P(WARM,1,mode=PLUS,sh=rad(x,y,r,[(WARM,k),(WARM,k*.5),(WARM,k*.16),(WARM,0)],[0,.3,.65,1])))
     c.restore();c.restore();c.restore();c.save();cam.on(c);g(c);c.restore();grassfg(c,t,0,-.9*on*(lvl+.2),1100,130)
@@ -437,11 +436,11 @@ def s11(c,t):
     def w(c):
         c.save();c.translate(650,-60);vac(c,t,0,.9,1,1 if t>15.6 else 0,1 if t>17.1 else 0);c.restore()
         for i,(x,y,k,col) in enumerate(CR):
-            g=sm((t-14.2)/1.6);X=lerp(x,[640,1300,740,1290,1420,530,560][i],g);Y=lerp(y,[770,770,850,850,700,690,850][i],g)
+            g=sm((t-14.2)/1.6);X=lerp(x,[640,1290,740,1190,1400,530,560][i],g);Y=lerp(y,[770,770,850,850,700,690,850][i],g)
             if i in(5,4,0,1,6):crit(c,X,Y+(-10*abs(sin(t*7+i))*g),k,col,t,1.,hap,0,((960-X)*.012,2))
         sheep(c,sx+tr*(1-lit),sy,1.,t,look=look_at(sx,sy,1,*p),legs='stand',arms=((-40,70),(50 if t<13.6 else 40,72)) if t<15.6 else((-110,70),kf(t,(15.6,(110,64)),(16.4,(190,50)),(17.0,(190,50)),(17.15,(196,74)))),mouth_='wavy' if t<12.4 else 'smile',brow=-.8 if t<14 else 0,er=(34,40) if t<12.6 else(30,35),pr=6 if t<12.2 else 13,blink=t>12.6,ear=-16 if t<12.4 else 0,puff=1.02+.02*sin(t*3))
         for i,(x,y,k,col) in enumerate(CR):
-            g=sm((t-14.2)/1.6);X=lerp(x,[640,1300,740,1290,1420,530,560][i],g);Y=lerp(y,[770,770,850,850,700,690,850][i],g)
+            g=sm((t-14.2)/1.6);X=lerp(x,[640,1290,740,1190,1400,530,560][i],g);Y=lerp(y,[770,770,850,850,700,690,850][i],g)
             if i in(2,3):crit(c,X,Y+(-10*abs(sin(t*7+i))*g),k,col,t,1.,hap,0,((960-X)*.012,-6))
         pass
     def g(c):
@@ -454,7 +453,7 @@ def s11(c,t):
 ev(10,(1.2,'eye1',.5),(2.8,'cricketstop',.2),(3.1,'creak',.5),(4.2,'creak',.5),*[(5.2+i*.36,'eyes%d'%i,.6) for i in range(7)],(5.4,'heart',.9),(8.6,'rattle2',.6),(11.2,'glowup',.9),(13.6,'land',.5),(14.4,'aww',.6),(15.7,'huh',.4),(17.15,'click',1.))
 # 12 --------------------------------------------------------------- the sky comes back
 def s12(c,t):
-    mo=(960,700);cam=Cam(960,kf(t,(0,600),(3,420),(13,380)),kf(t,(0,1.),(3,.76),(13,.70)),0,14*exp(-t*.9)*(t>.2),t);ox,oy=cam.sky_pt(*mo);amb=mix((.05,.05,.12),(.52,.57,.95),sm((t-1.)/3.6))
+    mo=(960,700);cam=Cam(960,kf(t,(0,600),(3,420),(13,380)),kf(t,(0,1.),(3,.76),(13,.70)),0,14*exp(-t*.9)*(t>.2),t);z=1+(cam.z-1)*.35;m=((mo[0]-cam.x)*cam.z,(mo[1]-cam.y)*cam.z);ox,oy=m[0]/z+960+(cam.x-960)*.35,m[1]/z+540+(cam.y-540)*.35;amb=mix((.05,.05,.12),(.52,.57,.95),sm((t-1.)/3.6))
     sky(c,0,0,1);c.drawColor(I('020108',1-sm((t-.4)/3.)));c.save();cam.on(c,.35)
     au=sm((t-4.5)/3)
     if au>0:
@@ -469,7 +468,7 @@ def s12(c,t):
     u=cl((t-3.2)/1.3)
     if t>3.2:
         s=1+.32*exp(-(t-4.5)*4)*cos((t-4.5)*14) if t>4.5 else 1;moon(c,lerp(ox,MOON[0],eo(u)),lerp(oy,MOON[1],eo(u))-200*sin(pi*u),MOON[2]*(.1+.9*eo(u))*s,t)
-    c.restore();c.save();cam.far(c);c.saveLayer();hills(c,0,cam.y-540,t);c.saveLayer(None,skia.Paint(BlendMode=MOD));c.drawColor(I(mix((.05,.05,.12),(1,1,1),sm((t-1)/3.5))));c.restore();c.restore();c.restore()
+    c.restore();c.save();zz=1+(cam.z-1)*.4;c.translate(W/2,H/2);c.scale(zz,zz);c.translate(-W/2,-H/2);c.saveLayer();hills(c,0,cam.y-540,t);c.saveLayer(None,skia.Paint(BlendMode=MOD));c.drawColor(I(mix((.05,.05,.12),(1,1,1),sm((t-1)/3.5))));c.restore();c.restore();c.restore()
     p=fl(t,1120,520,60,40)
     def w(c):
         c.save();c.translate(1560,885);c.scale(.6,.6);bed_back(c,0,0);doz(c,-220,-292,.72,t,bubble=snore(t));bed_front(c,0,0,1,t);c.restore()
@@ -523,7 +522,7 @@ def s14(c,t):
         ting(c,SX+175,SY-262,t-10.5,1.2);pow_(c,t-12.75,sun_[0],sun_[1],2.6)
     sky(c,0,0,1,dawn=dawn);c.save();cam.on(c,.35)
     for x,y,r,q in STARS:c.drawCircle(x,y,r,P('FFFFFF',cl(1-dawn*1.1)*.8))
-    moon(c,*MOON,t,cl(1-dawn*1.3));c.restore();c.save();cam.far(c);sun(c) if t<12.75 or t<12.9 else None;hills(c,cam.x-960,cam.y-540,t,dawn);c.restore()
+    moon(c,*MOON,t,cl(1-dawn*1.3));c.restore();c.save();zz=1+(cam.z-1)*(.4 if t<10.9 or cam.z<1.2 else .4);c.translate(W/2,H/2);c.scale(zz,zz);c.translate(-W/2,-H/2);sun(c) if t<12.75 or t<12.9 else None;hills(c,cam.x-960,cam.y-540,t,dawn);c.restore()
     c.saveLayer();c.save();cam.on(c);tree(c,330,900,1.02,t);ground(c,t);w(c);c.restore();c.saveLayer(None,skia.Paint(BlendMode=MOD));c.drawColor(I(mix(AMB,(1,.96,.9),dawn)));c.restore();c.restore();c.save();cam.on(c);g(c);c.restore()
     if dawn>.6:c.drawPaint(P('FFFFFF',1,mode=PLUS,sh=rad(1590,sy,1300,[('FFD98A',.22*dawn),('FFB46A',.07*dawn),('FFB46A',0)])))
     grassfg(c,t,(cam.x-960)*1.4,0,1100,130*cam.z**.5,col=mix(rgb('0E1433'),rgb('1F4A44'),dawn))
@@ -539,7 +538,5 @@ def s15(c,t):
     if t<2.2:eyes_only(c,960,560,1.2,look_at(960,580,1.2,*p)[0] if t>1 else(0,0),lid,8,(33,38))
     ff(c,p,t,1.6,1-sm((t-5.3)/.5),trail=lambda q:(kf(q,(.9,(2050,300)),(2.1,(1180,420)),(3.,(960,770)))[0]+16*sin(q*5),kf(q,(.9,(2050,300)),(2.1,(1180,420)),(3.,(960,770)))[1]+10*cos(q*6))) if t>.8 and t<5.9 else None
 ev(14,(.35,'eye1',.6),(1.,'fly',.6),(2.1,'theend',.8),(5.4,'blinkoff',.6))
-import shots
-shots.setup(EV)
-S=[(d,at(i,f)) for i,(d,f) in enumerate([(11,s1),(13.6,s2),(13,s3),(12.4,s4),(17.6,s5),(12.6,s6),(13,s7),(16.8,s8),(13,s9),(21.2,s10),(17.8,s11),(10,s12),(10.4,s13),(13.6,s14),(6.4,s15)])]
-if __name__=='__main__':render(S,post=post)
+S=[(11,s1),(13.6,s2),(13,s3),(12.4,s4),(17.6,s5),(12.6,s6),(13,s7),(16.8,s8),(13,s9),(21.2,s10),(17.8,s11),(10,s12),(10.4,s13),(13.6,s14),(6.4,s15)]
+if __name__=='__main__':render(S)
