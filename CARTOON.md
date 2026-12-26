@@ -17,3 +17,5 @@ Set by the owner on 26 Dec 2026. They apply to the long cartoons, not to the dai
 - **Overlaps must be checked before every final render:** characters, hands, eyes, hair and props cutting into each other. Check the whole film, fix what is found, then render, then look over the result once more.
 - **Quality bar:** episode 1, "HIC!" version 2, was approved. Tidy pictures and good transitions. Later episodes must be at least this good.
 - **Episodes:** 1 "HIC!" (done, not uploaded). 2 "SLEEPWALKER" (story proposed, not started; wait for the owner's go-ahead).
+- **Richer props:** every place needs detailed props that take part in the joke, not decoration only. Aim for at least 8 different props per place, of which 3 or more move, break or get used.
+- **Update:** episode 1 was uploaded and scheduled for 26 Dec 2026, 21:00 WIB. The owner approved starting episode 2, "SLEEPWALKER", once episode 1 is live. Show it to the owner before any upload.
