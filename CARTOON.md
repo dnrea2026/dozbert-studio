@@ -40,3 +40,10 @@ After publishing, read the audience retention and write down where people leave.
 - Point viewers to the full episode in the description. The "related video" link is set by the owner in YouTube Studio.
 - Show the Shorts to the owner together with the long video. One approval covers the whole set.
 - Compare the Shorts afterwards: the scene that keeps most viewers shows what the next episode needs more of.
+
+## Weekly rhythm (agreed with the owner, 26 Dec 2026; replaces the numbers above where they differ)
+- **Saturday:** one long episode, 8 to 10 minutes. **Sunday to Friday:** one Short a day from that episode, 6 in total.
+- One package per week: the owner watches the episode and the 6 Shorts, approves once, then everything is scheduled.
+- 8 to 10 minutes needs about 16 to 20 places or clearly different corners, and a story in three acts: the problem, the disaster, the turn. If the jokes run out, make it shorter. Never fill time.
+- Episode 2, "SLEEPWALKER", is the first try at this length. Write down the real time spent on each step, then decide whether the pace can go up.
+- No recurring task yet. Set it up after episode 2 has shown that the method works.
