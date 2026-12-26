@@ -30,3 +30,13 @@ Set by the owner on 26 Dec 2026. They apply to the long cartoons, not to the dai
 7. **Ending:** last joke, then stop. No long credits.
 8. Check the first 10 seconds on their own, as stills and as a separate clip, before the full render.
 After publishing, read the audience retention and write down where people leave. Fix that in the next episode.
+
+## Shorts cut from every episode (owner's request, 26 Dec 2026, from episode 2 on)
+- Each episode delivers one long video and 3 Shorts, 20 to 35 seconds each, 1080 x 1920.
+- Pick scenes that work alone: a clear problem, an escalation and a laugh. Mark them while writing the story, not afterwards.
+- Render the scene again with a vertical camera. Do not crop the wide picture: faces and props get cut off.
+- Each Short follows the hook rules on its own, has its own ending or loops, and gets its own title. Music starts and ends cleanly.
+- Order: long video first, then one Short a day on the following days. Never all at once.
+- Point viewers to the full episode in the description. The "related video" link is set by the owner in YouTube Studio.
+- Show the Shorts to the owner together with the long video. One approval covers the whole set.
+- Compare the Shorts afterwards: the scene that keeps most viewers shows what the next episode needs more of.
