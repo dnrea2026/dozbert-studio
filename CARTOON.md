@@ -12,3 +12,8 @@ Set by the owner on 26 Dec 2026. They apply to the long cartoons, not to the dai
 9. **Nothing passes through anything.** Check distances between characters, hands, props and eyelids over the whole film before the final render.
 10. **Faces carry the jokes.** Every joke has a close-up reaction.
 11. Nothing is uploaded without the owner's approval.
+
+## Owner's notes, 26 Dec 2026
+- **Overlaps must be checked before every final render:** characters, hands, eyes, hair and props cutting into each other. Check the whole film, fix what is found, then render, then look over the result once more.
+- **Quality bar:** episode 1, "HIC!" version 2, was approved. Tidy pictures and good transitions. Later episodes must be at least this good.
+- **Episodes:** 1 "HIC!" (done, not uploaded). 2 "SLEEPWALKER" (story proposed, not started; wait for the owner's go-ahead).
