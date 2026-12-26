@@ -234,8 +234,9 @@ def noise(c,w,h,a,f=.012,mode=skia.BlendMode.kSoftLight):
 def sky(c,x,y,z,kind='night',dawn=0.):
     def n(k):k.drawPaint(P('FFFFFF',sh=lin(0,0,0,1080,['0B0A2C','1A1A55','2C3A86','4A6BB0','7FA0CC'],[0,.35,.62,.84,1])));noise(k,W,H,.35,.003)
     def d(k):k.drawPaint(P('FFFFFF',sh=lin(0,0,0,1080,['3C5FB8','7E8FDC','F6A9B8','FFCF87','FFF0B8'],[0,.3,.58,.78,1])));noise(k,W,H,.3,.003)
-    c.drawImage(cached('sky',W,H,n),0,0)
+    c.save();r=CUR.rot if CUR else 0;c.translate(W/2,H/2);c.rotate(r);c.scale(1.35,1.35);c.translate(-W/2,-H/2);c.drawImage(cached('sky',W,H,n),0,0)
     if dawn>0:c.drawImage(cached('dawn',W,H,d),0,0,skia.SamplingOptions(),skia.Paint(Alphaf=cl(dawn)))
+    c.restore()
 def moon(c,x,y,r,t=0,a=1.,sx=1.,sy=1.,rot=0,face=0):
     glow(c,x,y,r*4.2,'8FB4FF',.42*a);glow(c,x,y,r*1.9,'FFF3D0',.35*a);c.save();c.translate(x,y);c.rotate(rot);c.scale(sx,sy)
     c.drawCircle(0,0,r,P('FFF6DC',a,sh=rad(r*.3,-r*.35,r*1.7,['FFFDF2','FFF0C4','E3CB9A'])))
@@ -284,17 +285,34 @@ def tree(c,x,y,s,t,bendx=0.):
     c.restore()
 def grassfg(c,t,dx=0.,wind=0.,y=1090,h=150,n=70,a=1.,col='0E1433'):
     R=random.Random(8)
+    if CUR:
+        y=max(1070,(1080-CUR.y)*CUR.z*1.12+545)
+        if y-h*1.3>1240:return
+    c.save();CUR and CUR.roll(c,1.12)
     for i in range(n):
         x=(R.uniform(-200,W+200)-dx)%(W+400)-200;hh=h*R.uniform(.5,1.2);b=wind*hh*.6+R.uniform(-26,26)+9*sin(t*1.5+x/160);w=R.uniform(7,13);c.drawPath(path(('m',x-w,y),(x-w*.4+b*.3,y-hh*.6,x+b,y-hh),(x+w*.7+b*.3,y-hh*.55,x+w,y),'z'),P(col,a))
+    c.restore()
+CUR=None
 class Cam:
-    def __init__(s,x=960,y=540,z=1.,rot=0.,shake=0.,t=0.):s.x=x+shake*sin(t*61);s.y=y+shake*cos(t*53);s.z=z;s.rot=rot
-    def on(s,c,f=1.):
-        z=1+(s.z-1)*f;c.translate(W/2,H/2);c.rotate(s.rot*f);c.scale(z,z);c.translate(-(960+(s.x-960)*f),-(540+(s.y-540)*f))
-    def pt(s,x,y):return((x-s.x)*s.z+W/2,(y-s.y)*s.z+H/2)
+    """x,y = world point in the middle; z zoom; rot roll in degrees; pitch > 0 looks up from below, < 0 looks down; yaw turns sideways."""
+    def __init__(s,x=960,y=540,z=1.,rot=0.,shake=0.,t=0.,pitch=0.,yaw=0.):
+        global CUR
+        s.x=x+shake*sin(t*61)/max(z,1)**.5;s.y=y+shake*cos(t*53)/max(z,1)**.5;s.z=z;s.rot=rot;s.pitch=pitch;s.yaw=yaw;CUR=s
+    def mat(s,f=1.):
+        z=1+(s.z-1)*f if s.z>=1 or f>=1 else 1+(s.z-1)*f;m=skia.Matrix();m.setTranslate(-(960+(s.x-960)*f),-(540+(s.y-540)*f));m.postScale(z,z);m.postRotate(s.rot);k=skia.Matrix();k.setAll(1,0,0,0,1,0,s.yaw*.00026,-s.pitch*.00030,1);m.postConcat(k);m.postTranslate(W/2,H/2);return m
+    def on(s,c,f=1.):c.concat(s.mat(f))
+    def far(s,c):
+        z=1+(s.z-1)*.4;m=skia.Matrix();m.setTranslate(-W/2,-H/2);m.postScale(z,z);m.postRotate(s.rot);k=skia.Matrix();k.setAll(1,0,0,0,1,0,s.yaw*.00026,-s.pitch*.00030,1);m.postConcat(k);m.postTranslate(W/2,H/2);c.concat(m)
+    def roll(s,c,k=1.):c.translate(W/2,H/2);c.rotate(s.rot);c.scale(k,k);c.translate(-W/2,-H/2)
+    def pt(s,x,y):q=s.mat().mapXY(x,y);return(q.x(),q.y())
+    def sky_pt(s,x,y,f=.35):
+        q=s.mat().mapXY(x,y);i=skia.Matrix();s.mat(f).invert(i);r=i.mapXY(q.x(),q.y());return(r.x(),r.y())
 AMB=(.50,.55,.92)
 def stage(c,cam,t,world,lights=(),after=None,amb=AMB,stars=1.,moon_=MOON,dawn=0.,wind=0.,tree_=(330,900,1.02),fg=1,gnd=True,bend=0.,sky_=True,hill=True,vig=.5,extra_sky=None):
     """Sky, hills, then the lit world, then glow, grass in front and a vignette. lights: (x,y,radius,colour,strength)."""
     if sky_:
+        dof=max(0,(cam.z-1.7)*4.5);dof=min(dof,9)
+        if dof>.5:c.saveLayer(None,skia.Paint(ImageFilter=skia.ImageFilters.Blur(dof,dof,skia.TileMode.kClamp)))
         sky(c,0,0,1,dawn=dawn);c.save();cam.on(c,.35)
         if stars>0 and dawn<1:
             for x,y,r,p in STARS:
@@ -304,7 +322,8 @@ def stage(c,cam,t,world,lights=(),after=None,amb=AMB,stars=1.,moon_=MOON,dawn=0.
         if moon_ and dawn<1:moon(c,*moon_,t,1-dawn)
         c.restore()
     else:c.drawColor(I('000000'))
-    if hill:c.save();z=1+(cam.z-1)*.4;c.translate(W/2,H/2);c.scale(z,z);c.translate(-W/2,-H/2);hills(c,cam.x-960,cam.y-540,t,dawn);c.restore()
+    if hill:c.save();cam.far(c);hills(c,cam.x-960,cam.y-540,t,dawn);c.restore()
+    if sky_ and dof>.5:c.restore()
     c.saveLayer();c.save();cam.on(c)
     if tree_:tree(c,*tree_,t,bend)
     if gnd:ground(c,t)
@@ -321,12 +340,12 @@ def ff(c,p,t,s=1.,lit=1.,face=1,flip=1,trail=None,mood='happy',tilt=0.,halo=1.):
         L=[trail(t-k*.018) for k in range(26)]
         for k in range(25,0,-1):q=1-k/26;c.drawLine(*L[k],*L[k-1],P('FFE45C',.5*q*lit,2+9*q*s,mode=PLUS))
     glow(c,*p,250*s*halo,'FFC83B',.42*lit);firefly(c,*p,s,t,face,flip,lit,mood,tilt);glow(c,p[0]-12*s*flip,p[1]+6*s,70*s,'FFF6A0',.9*lit)
-def render(S,out='sc'):
+def render(S,out='sc',post=None):
     """S: list of (seconds, function(canvas,t)). still name.png t... | render i j ..."""
     B=[0]
     for d,_ in S:B.append(B[-1]+d)
     sf=skia.Surface(W,H)
-    def frame(i,t):c=sf.getCanvas();c.resetMatrix();c.clear(I('000000'));c.save();S[i][1](c,t);c.restore();return sf.makeImageSnapshot().toarray(colorType=skia.kBGRA_8888_ColorType)
+    def frame(i,t):c=sf.getCanvas();c.resetMatrix();c.clear(I('000000'));c.save();S[i][1](c,t);c.restore();post and post(sf,c,i,t);return sf.makeImageSnapshot().toarray(colorType=skia.kBGRA_8888_ColorType)
     if sys.argv[1]=='still':
         import cv2;ims=[]
         for x in sys.argv[3:]:

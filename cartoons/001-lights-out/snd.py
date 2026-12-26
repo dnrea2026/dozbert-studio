@@ -62,6 +62,10 @@ def sfx(n):
 for i,E in EV.items():
     for t,n,g in E:
         if n not in('vac','cricketstop'):add(fx,B[i]+t,sfx(n),g*.42)
+import shots
+for i,L in shots.SH.items():
+    for a,m,K in L:
+        if m=='whip':add(fx,B[i]+a-.03,sfx('whoosh'),.16)
 # snoring, crickets, engine
 def snr_(d=1.35):t=tt(d);r=ns(d,70,420)*(.45+.55*np.maximum(0,np.sin(2*pi*24*t)));return r*np.sin(pi*t/d)**1.3
 for i in(0,1,2,3,4,5,6,9,12):
