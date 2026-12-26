@@ -1,4 +1,5 @@
 *.mp4
+!tests/*.mp4
 !videos/*.mp4
 mix.wav
 l.txt
