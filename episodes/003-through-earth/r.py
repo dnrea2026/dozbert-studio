@@ -77,7 +77,7 @@ def s2(c,t,g):
         for i in(-18,0,18):c.move_to(i,52);c.line_to(i,84);c.set_line_width(7);c.set_source_rgb(*OUT);c.stroke()
         c.rotate(.5*sin(t*11));limb(c,[(-70,-60),(-90,-110),(-62,-150)],hx('FFF3DC'),20);c.restore()
     guy(c,545,880+14*sin(t*5),.98,t,lid=.15,pr=17,mouth='o' if t<3 else 'flat',tilt=.16*sin(t*2.2),look=(-26,-4) if t<4.2 else(0,0),arms=FLAP(t),blink=t>4.2)
-    if g<A(3)-.05:badge(c,'12.2 KM DOWN',t-.1,WH)
+    if g<A(3)-.05:badge(c,'7.6 MILES DOWN',t-.1,WH)
     else:
         u=g-A(3)+.05;badge(c,'TRIP: 0.1% DONE',u,hx('FF8FA3'));k=pop(u,.15);c.save();c.translate(540,470);c.scale(max(k,.01),1);rr(c,-280,-34,560,68,30);fs(c,WH,12);rr(c,-270,-24,20,48,9);fs(c,hx('FF3B6B'),0);c.restore()
 def sun(c,x,y,r,t):
@@ -107,7 +107,7 @@ def s4(c,t,g):
     for i in(3,2,1):
         c.push_group();guy(c,540,930-i*95,1.0,t,lid=0,pr=11,mouth='o',arms=((-120,-230),(120,-230)),blink=False,legs=0);c.pop_group_to_source();c.paint_with_alpha(.13*(4-i)*v)
     guy(c,540+j*sin(t*61),930+j*sin(t*47),1.0,t,lid=0,pr=11,mouth='talk',arms=((-120,-230+10*sin(t*30)),(120,-230-10*sin(t*30))),blink=False,sq=-.10*v)
-    txt(c,f'{int(28000*v):,}'+('+' if v>=.999 else ''),540,300,190,YE,34,sx=pop(t,.05));txt(c,'KM/H',540,430,96,WH,26,sx=pop(t,.12))
+    txt(c,f'{int(17000*v):,}'+('+' if v>=.999 else ''),540,300,190,YE,34,sx=pop(t,.05));txt(c,'MPH',540,430,96,WH,26,sx=pop(t,.12))
 def arrow(c,x,y,q,s,col):
     c.save();c.translate(x,y);c.rotate(q);c.scale(s,s);c.move_to(0,-95);c.line_to(62,-20);c.line_to(26,-20);c.line_to(26,70);c.line_to(-26,70);c.line_to(-26,-20);c.line_to(-62,-20);c.close_path();fs(c,col,12);c.restore()
 def s5(c,t,g):
@@ -154,7 +154,7 @@ def s7(c,t,g):
         for i in range(8):
             z=cl(u*1.6)
             if z<1:ell(c,520+(i-3.5)*95*z,1215-260*z*(1-z)*2-20*(i%3),24*(1-z)+4,24*(1-z)+4);fs(c,hx('8A5A3A'),6)
-    badge(c,'38 MINUTES',t,YE) if g<A(10)+1.7 else badge(c,'NEW ZEALAND',g-A(10)-1.7,WH) if g<A(11) else badge(c,'SPEED: 0 KM/H',g-A(11),hx('FF8FA3'))
+    badge(c,'38 MINUTES',t,YE) if g<A(10)+1.7 else badge(c,'NEW ZEALAND',g-A(10)-1.7,WH) if g<A(11) else badge(c,'SPEED: 0 MPH',g-A(11),hx('FF8FA3'))
 def s8(c,t,g):
     if g>=A(13)-.06:
         fall0(c,g-T);globe(c,925,560,105,-.75+.08*(g-T));return
@@ -166,4 +166,4 @@ def s8(c,t,g):
         c.save();c.translate(400,770);c.scale(k,k);rr(c,-160,-85,320,150,40);fs(c,WH);c.move_to(-110,58);c.line_to(-140,125);c.line_to(-50,60);c.close_path();fs(c,WH,0);c.move_to(-110,65);c.line_to(-140,125);c.line_to(-50,65);c.set_line_width(11);c.set_source_rgb(*OUT);c.stroke();txt(c,'Baa-ye.',0,-10,82,OUT);c.restore()
     badge(c,'NOPE',t,hx('FF8FA3'))
 S=[s0,s1,s2,s3,s4,s5,s6,s7,s8]
-if __name__=='__main__':run(S,T,B,captions(LN,T,{'28,000':22,'38':10}))
+if __name__=='__main__':run(S,T,B,captions(LN,T,{'17,000':22,'38':10}))

@@ -65,12 +65,12 @@ def palm(c,x,y,s,b=0):
     c.restore()
 def s2(c,t,g):
     rays(c,t,hx('FFD35C'),hx('FFDD7C'),cy=760);floor(c,hx('F2B56B'));palm(c,130,1260,1.0,18*sin(t*3));palm(c,900,1260,.8,14*sin(t*3+1))
-    p=ease((g-A(3)-.3)/3.6);v=1670*p
+    p=ease((g-A(3)-.2)/(E_(3)-A(3)-.4));v=1037*p
     c.save();c.translate(540,650);k=.88*pop(t,.12);c.scale(max(k,.01),max(k,.01));ell(c,0,0,262,262);fs(c,hx('2B2350'),14)
     for i in range(11):
         q=pi*.8+i*pi*1.4/10;c.move_to(225*cos(q),225*sin(q));c.line_to(192*cos(q),192*sin(q));c.set_line_width(12);c.set_source_rgb(*(hx('FF5A5F') if i>7 else(1,1,1)));c.stroke()
     q=pi*.8+pi*1.4*p+.015*sin(t*50)*p;c.set_line_cap(C.LINE_CAP_ROUND);c.move_to(0,0);c.line_to(180*cos(q),180*sin(q));c.set_line_width(16);c.set_source_rgb(*hx('FFE036'));c.stroke();ell(c,0,0,22,22);fs(c,hx('FFE036'),8)
-    txt(c,f'{int(v):,}',0,120,92,(1,1,1));txt(c,'KM/H',0,192,46,hx('FFE036'));c.restore()
+    txt(c,f'{round(v):,}',0,120,92,(1,1,1));txt(c,'MPH',0,192,46,hx('FFE036'));c.restore()
     y=g>A(4);guy(c,540,1085,.66,t,lid=0 if y else .3,pr=12 if y else 20,mouth='o' if y else 'flat',look=(0,0) if y else(0,-24),arms=((-150,-70),(150,-70)) if y else((-190,150),(190,150)),sweat=2 if y else 0,blink=not y)
     badge(c,'THE EQUATOR',t,hx('FFFFFF'))
 def s3(c,t,g):
@@ -86,28 +86,35 @@ def s4(c,t,g):
         h=[300,420,260,360,480,300,400,280,440][i];x=x0+i*230;c.rectangle(x,1240-h,205,h);fs(c,hx('6F8299'),0)
         for a in range(3):
             for b in range(int(h/90)):c.rectangle(x+28+a*56,1275-h+b*82,30,42);c.set_source_rgb(*hx('FFE9A8' if (a+b+i)%3 else '5A6C82'));c.fill()
-    c.save();c.translate(760+x0*.8,1240);c.scale(.76,.76);c.rectangle(-62,-700,124,700);fs(c,hx('D9B36C'));c.rectangle(-78,-730,156,150);fs(c,hx('E8C988'));ell(c,0,-655,54,54);fs(c,(1,1,1),9)
-    for q,l,w in((t*9,42,7),(t*1.5,28,10)):c.move_to(0,-655);c.line_to(l*sin(q),-655-l*cos(q));c.set_line_width(w);c.set_source_rgb(*OUT);c.stroke()
-    c.move_to(-78,-730);c.line_to(0,-880);c.line_to(78,-730);c.close_path();fs(c,hx('6B7C52'));c.restore()
+    c.save();c.translate(770+x0*.8,1240);c.scale(.76,.76)
+    for w,h0,h1,col in((230,0,330,'C9B08A'),(170,330,590,'D6BE98'),(110,590,770,'E3CDA8'),(60,770,850,'D6BE98')):
+        c.rectangle(-w/2,-h1,w,h1-h0);fs(c,hx(col))
+        for i in range(int(w/40)):
+            for q in range(int((h1-h0-30)/50)):c.rectangle(-w/2+14+i*(w-28)/max(1,int(w/40)),-h1+22+q*50,16,28);c.set_source_rgb(*hx('7A6A58' if (i+q)%3 else 'FFE9A8'));c.fill()
+    c.move_to(-14,-850);c.line_to(0,-1010);c.line_to(14,-850);c.close_path();fs(c,hx('AEB9CC'));c.restore()
     floor(c,hx('56657A'));R=random.Random(2)
     for i in range(60):
         x=R.uniform(-200,W);y=(R.uniform(0,1900)+t*1900)%1900;c.move_to(x,y);c.line_to(x-14,y+46);c.set_line_width(5);c.set_source_rgba(.85,.93,1,.5);c.stroke()
     lines(c,t,12,500,1200,3600,.6,3);flyer(c,470,1010,.92,t,mouth='flat',lid=.3,ang=1.2,look=(0,-14))
-    c.save();c.translate(800+8*sin(t*20),930);c.rotate(.2*sin(t*9));ell(c,56,0,26,28);c.set_source_rgb(*OUT);c.set_line_width(20);c.stroke();rr(c,-52,-44,104,92,24);fs(c,(1,1,1));ell(c,0,-42,46,13);fs(c,hx('B5692F'),7);c.restore()
-    badge(c,'LONDON',t,hx('FFFFFF'))
+    c.save();c.translate(800+12*sin(t*9),1150+20*sin(t*5));c.rotate(-.28+.12*sin(t*6));c.scale(1.15,1.15)
+    c.move_to(-75,-30);c.line_to(-48,-86);c.line_to(48,-86);c.line_to(80,-30);c.close_path();fs(c,hx('CFE8FF'));rr(c,-150,-36,300,78,26);fs(c,hx('FFC21F'));rr(c,-34,-116,68,32,8);fs(c,(1,1,1),8);txt(c,'TAXI',0,-100,26,OUT)
+    for i in range(12):c.rectangle(-132+i*22,2 if i%2 else 13,22,11);c.set_source_rgb(*OUT);c.fill()
+    for d in(-88,88):ell(c,d,42,32,32);fs(c,hx('3A3550'),10);ell(c,d,42,11,11);fs(c,(1,1,1),0)
+    c.restore()
+    badge(c,'NEW YORK',t,hx('FFFFFF'))
     k=pop(g,A(6)+1.3)
-    txt(c,'~1,040 KM/H',540,450,110,hx('FFE036'),26,sx=k)
+    txt(c,'~790 MPH',540,450,110,hx('FFE036'),26,sx=k)
 def s5(c,t,g):
     c.set_source_rgb(*hx('5B6B8C'));c.paint();lines(c,t,34,150,1240,4600,.55,5);floor(c,hx('46603F'));u=g-A(8)
     c.rectangle(250,760,26,500);fs(c,hx('AEB9CC'));flyer(c,520,840,.8,t,ang=1.45,arms=((-200,60),(-90,190)),mouth='wavy')
     if u<0:
         q=t*1.1;c.save();c.translate(760+300*q,1120-260*q);c.rotate(q*2);c.move_to(-150,40);c.line_to(0,-80);c.line_to(150,40);c.close_path();fs(c,hx('C4513F'));c.restore();badge(c,'AIR: STILL GOING',t,hx('FFFFFF'))
     else:
-        for i,(n,v,col,d) in enumerate((('STRONGEST GUST EVER',408,'8FD3FF',.1),('THIS',1670,'FF5A5F',.6))):
-            y=300+i*170;w=860*v/1670*ease((u-d)/.5)
+        for i,(n,v,col,d) in enumerate((('STRONGEST GUST EVER',253,'8FD3FF',.1),('THIS',1037,'FF5A5F',.6))):
+            y=300+i*170;w=860*v/1037*ease((u-d)/.5)
             if u>d:
                 rr(c,110,y,max(w,40),86,22);fs(c,hx(col));txt(c,f'{n}',126,y-34,46,(1,1,1),14,al=0)
-                txt(c,f'{v:,} KM/H',126+max(w,40) if i==0 else 150,y+42,58,(1,1,1) if i==0 else OUT,14 if i==0 else 0,al=0)
+                txt(c,f'{v:,} MPH',126+max(w,40) if i==0 else 150,y+42,58,(1,1,1) if i==0 else OUT,14 if i==0 else 0,al=0)
 def wave(c,x,y,s,t):
     c.save();c.translate(x,y);c.scale(s,s);c.move_to(-900,1500);c.line_to(-900,-260);c.curve_to(-600,-620,-120,-700,170,-430);c.curve_to(330,-270,290,-90,150,-60);c.curve_to(200,-190,90,-290,-30,-240);c.curve_to(-190,-160,-60,250,260,420);c.line_to(300,900);c.line_to(300,1500);c.close_path();fs(c,hx('2F86D6'),15)
     for i in range(9):
@@ -138,7 +145,7 @@ def s7(c,t,g):
         q=(t*.6+i/3)%1;ell(c,690+12*sin(q*7+i),1005-90*q,10+10*q,10+10*q);c.set_source_rgba(1,1,1,.5*(1-q));c.fill()
     for i in range(50):
         x=(R.uniform(0,W)+30*sin(t+i))%W;y=(R.uniform(0,1900)+t*130)%1900;ell(c,x,y,6,6);c.set_source_rgba(1,1,1,.8);c.fill()
-    badge(c,'NORTH POLE',t,hx('FFFFFF'));txt(c,'SPEED: ~0 KM/H',540,450,96,hx('FFE036'),24,sx=pop(g,A(11)+.4))
+    badge(c,'NORTH POLE',t,hx('FFFFFF'));txt(c,'SPEED: ~0 MPH',540,450,96,hx('FFE036'),24,sx=pop(g,A(11)+.4))
 def s8(c,t,g):
     stars(c,t);e=T-g;n=g>A(14)-.05
     rot=-14*(e+.42);ac=ease(t/.8);earth(c,540,1010,400,rot*1 if ac>.99 else rot)
@@ -146,4 +153,4 @@ def s8(c,t,g):
     guy(c,540,520,.55,t if not n else .3,blink=not n,lid=.3 if n else(.6 if rl else .15),bag=.4,mouth='flat' if n else('smile' if rl else 'o'),look=(0,0),arms=((-190,150),(190,150)))
     if not n:badge(c,'SPINNING AGAIN',t,hx('9BE88B'),y=225)
 S=[s0,s1,s2,s3,s4,s5,s6,s7,s8]
-if __name__=='__main__':run(S,T,B,captions(LN,T,{'1670':30,'is...':6,"didn't.":9,'then...':8}))
+if __name__=='__main__':run(S,T,B,captions(LN,T,{'is...':6,"didn't.":9,'then...':8}))

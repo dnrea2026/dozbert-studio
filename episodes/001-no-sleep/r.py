@@ -110,7 +110,7 @@ def sheep(c,x,y,s,t,a=1,flip=1):
 def badge(c,s,t,col,y=270):
     k=pop(t,.02,.3)
     if k<=0:return
-    c.save();c.translate(540,y);c.rotate(-.05+.012*sin(t*3));c.scale(k,k);Z=120 if len(s)<10 else 106;w=tw(c,s,Z)+100
+    c.save();c.translate(540,y);c.rotate(-.05+.012*sin(t*3));c.scale(k,k);Z=120 if len(s)<10 else 106 if len(s)<15 else 92;w=tw(c,s,Z)+100
     rr(c,-w/2+10,-80+14,w,170,40);c.set_source_rgb(*OUT);c.fill();rr(c,-w/2,-80,w,166,40);fs(c,col,13);txt(c,s,0,8,Z,OUT);c.restore()
 def zoom(c,z,cx=540,cy=900,dx=0,dy=0):c.translate(cx+dx,cy+dy);c.scale(z,z);c.translate(-cx,-cy)
 def face0(c,t,z=1,**k):
@@ -190,10 +190,10 @@ def s5(c,t,g):
     for q,L,w in((hrs/12*2*pi,120,20),(hrs*2*pi/3,195,12)):
         c.move_to(0,0);c.line_to(L*sin(q),-L*cos(q));c.set_line_width(w);c.set_source_rgb(*OUT);c.stroke()
     ell(c,0,0,20,20);fs(c,hx('B5533C'),8)
-    rr(c,-215,60,430,130,26);fs(c,OUT,0);txt(c,f'{int(hrs):03d} HOURS',0,125,84,hx('FFE36E'));c.restore()
+    rr(c,-215,60,430,130,26);fs(c,OUT,0);txt(c,f'{round(hrs):03d} HOURS',0,125,84,hx('FFE36E'));c.restore()
     if k<=0.01:txt(c,'TRUE STORY',540,760,170,hx('B5533C'),26,sc=(1,1,1),rot=-.05,sx=pop(t,.12))
     guy(c,540,1140,.62,t,lid=.1+.35*p,bag=p,red=p,mouth='smile' if p<.35 else('flat' if p<.75 else 'wavy'),look=(0,-22),arms=((-190,150-60*sin(t*3)),(190,150)),pr=22-8*p)
-    if g>a+.1:badge(c,'1964',g-a-.1,hx('FFFFFF'))
+    if g>a+.1:badge(c,'SAN DIEGO, 1964',g-a-.1,hx('FFFFFF'))
 def s6(c,t,g):
     c.set_source_rgb(*hx('1B2350'));c.paint();R=random.Random(3)
     for i in range(45):

@@ -31,11 +31,11 @@ def wind(t,d,g,lo=250,hi=2600):x=tt(d);add(fx,t,ns(d,lo,hi)*np.sin(np.pi*x/d)**.
 x=tt(.42);add(fx,0,np.sin(2*np.pi*(240*x+260*x*x))*.5*np.minimum(1,x*100),.22)            # spinning up
 add(fx,.42,sw(900,120,.4,3),.35);add(fx,.44,sw(150,38,.4),1.);add(fx,.44,ns(.14,200,3500)*np.exp(-tt(.14)*30),.4)
 P(A(1)+.02);P(B[1]+.05);add(fx,B[1]+.95,sw(250,1100,.35,2),.35);wind(B[1]+.95,.8,.2)
-P(B[2]+.12,350);x=tt(3.6);add(fx,A(3)+.3,np.sin(2*np.pi*(70*x+32*x*x))*np.minimum(1,x)*np.minimum(1,(3.6-x)*6),.13)   # engine rise
+P(B[2]+.12,350);D=E_(3)-A(3)-.1;x=tt(D);add(fx,A(3)+.2,np.sin(2*np.pi*(70*x+115/D*x*x))*np.minimum(1,x)*np.minimum(1,(D-x)*6),.13)   # engine rise
 P(A(4),700)
 wind(B[3],B[4]-B[3],.3,300,4000);add(fx,B[3]+.12,sw(130,32,.6),1.);add(fx,B[3]+.12,ns(.4,80,1500)*np.exp(-tt(.4)*9),.5)     # sonic boom
 wind(B[4],B[5]-B[4],.17,1500,8000);
-for q in(0,.45):add(fx,B[4]+.15+q,pl(523 if q==0 else 415,1.2),.26)
+for q,w in((.15,.14),(.38,.34)):x=tt(w);add(fx,B[4]+q,(np.sign(np.sin(2*np.pi*392*x))+np.sign(np.sin(2*np.pi*494*x)))*np.minimum(1,x*90)*np.minimum(1,(w-x)*40),.045)   # taxi horn
 P(A(6)+1.3);wind(B[5],B[6]-B[5],.32,200,2200);P(A(8)+.1,350);add(fx,A(8)+.6,sw(300,1300,.45,1),.25)
 x=tt(B[7]-B[6]);d=x[-1];add(fx,B[6],ns(B[7]-B[6],60,1300)[:len(x)]*(x/d)**1.5*np.minimum(1,(d-x)*12),.6)       # wave
 for i,f in enumerate((1047,1319,1568,2093)):add(fx,B[7]+.1+i*.09,pl(f,1.1),.17)
