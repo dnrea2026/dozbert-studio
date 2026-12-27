@@ -75,3 +75,11 @@ One change per episode, so it stays clear what helped.
 - Never edit a scene file in place while a render is running. Write a copy and swap it in, or test in a second folder.
 - Cloth over sleepers: raise it over each body, and pull it away before they stand up.
 - Time for 8 minutes with two processors: about 3 hours for the film and 1 hour for six Shorts.
+
+## Movement standard (owner's review of episode 2, 27 Dec 2026)
+- **Feet:** step length and pace come from the real speed, so a planted sole never slides. Everybody is set down on whatever is under them (floor, carpet, pier, rope, train) in every frame.
+- **Eating:** food travels in front of the face and ends exactly at the mouth, which opens as it arrives. Nothing vanishes behind a cheek.
+- **Falling things:** tumble about their own middle, follow a real curve, and never dip into the floor.
+- **Riders** (boat, wheel, cart) are fixed to what carries them, with no lag.
+- **Before the final render, measure the whole film:** gap between sole and floor, sliding while planted, sudden jumps in height, bodies inside props, bodies inside each other. Then look at close-ups of every place where something is touched, eaten, caught or carried.
+- Check the water line: waves may not wash over a pier or deck people stand on.
