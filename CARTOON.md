@@ -27,6 +27,18 @@ The owner wants one finished delivery, not a first version and then a repair. Do
 - [ ] Look at stills: at least one per shot, a close-up of every held, eaten or worn thing, and the upright framing of all 6 Shorts.
 - [ ] Calm camera: no shake, tilt or fast zoom.
 
+### Gate 3b. Acting and movement quality (owner's request, 29 Dec 2026, from episode 4 on)
+The owner likes the jokes, faces and professional movement of wordless slapstick series. Learn the craft, never copy their characters, stories, designs or sounds.
+- [ ] **Every big action has five parts:** wind-up, fast action with stretch, impact with squash, overshoot, settle. The wind-up tells the viewer where to look.
+- [ ] **Contrast in timing:** hold still, then explode. Impacts take 2 to 4 frames, reactions are held 15 to 30 frames. Never the same soft speed for everything.
+- [ ] **Follow-through:** tail, ears, cheeks, belly, wings and clothes arrive later than the body.
+- [ ] **Weight:** heavy characters start and stop slowly and shake what they land on; light ones snap.
+- [ ] **Clear poses:** each joke reads as a black silhouette. No arms hanging, no two characters moving in the same rhythm.
+- [ ] **Faces:** at least 12 distinct extreme expressions per episode; eyes move first, then head, then body. Pupils shrink, eyes pop, jaw drops, cheeks fill. Every joke is: action, held look, bigger reaction.
+- [ ] **Own movement for each character:** walk, run, fright and anger differ by personality.
+- [ ] **Joke rhythm:** set-up, repeat, break the pattern. The pain is always harmless.
+- [ ] Before building the episode, make a 15 to 20 second movement test and let the owner approve it.
+
 ### Gate 4. Sound
 - [ ] New music for every episode, in a different style from the last one, with real recorded instruments under a free licence. A style of its own for each place.
 - [ ] **Music changes every episode (owner's rule, repeated 29 Dec 2026).** Before composing, read the music log below. New main theme, new lead instruments, new tempo range and a new main style. Nothing from an earlier `score.py` or its melodies is copied; only the playing tool is reused. No main style returns within 5 episodes. Add a line to the log before delivery.
