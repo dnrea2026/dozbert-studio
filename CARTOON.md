@@ -28,6 +28,7 @@ The owner wants one finished delivery, not a first version and then a repair. Do
 
 ### Gate 4. Sound
 - [ ] New music for every episode, in a different style from the last one, with real recorded instruments under a free licence. A style of its own for each place.
+- [ ] **Music changes every episode (owner's rule, repeated 29 Dec 2026).** Before composing, read the music log below. New main theme, new lead instruments, new tempo range and a new main style. Nothing from an earlier `score.py` or its melodies is copied; only the playing tool is reused. No main style returns within 5 episodes. Add a line to the log before delivery.
 - [ ] Loudness about -15 LUFS, peak under -1 dB. No accidental silence; a silent joke keeps a faint sound.
 
 ### Gate 5. Only now: final render
@@ -49,6 +50,14 @@ The owner wants one finished delivery, not a first version and then a repair. Do
 ### What the numbers said so far
 - 29 Dec 2026: of 6 Shorts put online within 10 minutes, the first 3 got about 1,300 views each and the other 3 got 1 to 4. One case, not proof, but a good reason to spread them out.
 - The Shorts with 1,300 views brought almost nobody to the film (5 views). The bridge from Short to film needs work.
+
+### Music log
+| Episode | Main style | Lead sound |
+|---|---|---|
+| 1 HIC! | synthetic comedy band | computer-made sounds |
+| 2 SLEEPWALKER | same synthetic band (the owner noticed, do not repeat) | computer-made sounds |
+| 3 THE REMOTE | spy swing theme, then a style per place: jump blues, bossa and ska, soul, surf rock, whistle folk, toy march, bluegrass, space disco, samba, ragtime, koto and taiko, tango, hot-club swing | baritone sax theme, real recorded instruments |
+| 4 | must differ from all of the above, for example a brass-band parade, Balkan brass, funk, calypso or a small orchestra | choose with the story |
 
 ## Older rules (still valid where they do not differ)
 Set by the owner on 26 Dec 2026. They apply to the long cartoons, not to the daily Shorts.
