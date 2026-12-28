@@ -1,4 +1,56 @@
 # Rules for every cartoon episode
+
+## START HERE: right the first time (29 Dec 2026)
+The owner wants one finished delivery, not a first version and then a repair. Do the gates in order. **Do not start the final render while any gate is open.** If a later section says something else, this section wins.
+
+**Package:** 1 film of 8 to 10 minutes (1920 x 1080, 30 fps), 6 Shorts of 20 to 35 seconds (1080 x 1920, rendered upright, never cropped), 2 thumbnails, 1 text file. Files only: the owner uploads by hand.
+
+### Gate 1. Topic and title, before the story
+- [ ] Search YouTube (region US, sorted by views) for the idea of the film and for each of the 6 Shorts. Note view counts, dates and channel size.
+- [ ] Use the phrase people really watch. Weak phrase (top result under about 1,000 views): change the words, or the scene.
+- [ ] Title: English, 30 to 50 characters before the extra words, funny situation first, 1 or 2 emoji, **no hashtags in the title**. It must be true for the video.
+- [ ] Copy the pattern, never someone's title, story, character or picture.
+
+### Gate 2. Story
+- [ ] Something absurd in second 0 to 3; problem clear by second 8; new place or surprise every 15 to 20 seconds; a twist at the end.
+- [ ] 16 to 20 new places, none longer than about 30 seconds, at least 8 props each, 3 or more of them used in a joke.
+- [ ] The 6 Shorts are chosen here, each funny without the film.
+- [ ] No words, no brands, no known characters, no real names, nothing dangerous to copy. General audience, not made for kids.
+
+### Gate 3. Movement and contact, measured on the whole film
+- [ ] Feet touch the ground and do not slide. Riders are fixed to what carries them. Falling things tumble and never sink into the floor.
+- [ ] Food ends exactly at the open mouth.
+- [ ] **Everything is measured against everything:** each held or worn prop, each arm, each loose object, each face and body, in every scene. Checking bodies only is not enough: that is how the remote ended up in a cheek in episode 3.
+- [ ] Held props sit in front of the body, never against the face. Nobody hides another character's face in a joke.
+- [ ] Fix, then measure again until only split-second touches in fast chases are left. Say honestly which ones remain.
+- [ ] Look at stills: at least one per shot, a close-up of every held, eaten or worn thing, and the upright framing of all 6 Shorts.
+- [ ] Calm camera: no shake, tilt or fast zoom.
+
+### Gate 4. Sound
+- [ ] New music for every episode, in a different style from the last one, with real recorded instruments under a free licence. A style of its own for each place.
+- [ ] Loudness about -15 LUFS, peak under -1 dB. No accidental silence; a silent joke keeps a faint sound.
+
+### Gate 5. Only now: final render
+- [ ] Render in short pieces that can be resumed. Look at a contact sheet while it runs; stop early if something is wrong.
+- [ ] Do not change scene files during the render.
+- [ ] Afterwards check length, size, loudness, first 10 seconds, the ending, and text over faces in every file.
+
+### Gate 6. Delivery
+- [ ] Thumbnails come from the final pictures: one strong face, one odd object, at most 3 words, bottom right corner free for the time stamp.
+- [ ] Text file: title, description, 3 hashtags and tags for **all 7 videos**. No empty description.
+- [ ] Tell the owner what was checked, what could not be checked (the machine cannot hear or watch motion) and what is left.
+
+### Upload list for the owner
+1. Language of video and title: **English**. Category: Film & Animation. **Not made for kids.**
+2. Description from the text file in every video, Shorts too.
+3. **One video a day at 21:00 WIB** (9 a.m. in New York in winter), using Schedule. Never all on one day.
+4. In each Short set "Related video" to the full film (only possible in YouTube Studio).
+
+### What the numbers said so far
+- 29 Dec 2026: of 6 Shorts put online within 10 minutes, the first 3 got about 1,300 views each and the other 3 got 1 to 4. One case, not proof, but a good reason to spread them out.
+- The Shorts with 1,300 views brought almost nobody to the film (5 views). The bridge from Short to film needs work.
+
+## Older rules (still valid where they do not differ)
 Set by the owner on 26 Dec 2026. They apply to the long cartoons, not to the daily Shorts.
 
 1. **Only the characters stay the same.** Every episode gets new places and new props. Do not reuse a set.
