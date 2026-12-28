@@ -83,3 +83,9 @@ One change per episode, so it stays clear what helped.
 - **Riders** (boat, wheel, cart) are fixed to what carries them, with no lag.
 - **Before the final render, measure the whole film:** gap between sole and floor, sliding while planted, sudden jumps in height, bodies inside props, bodies inside each other. Then look at close-ups of every place where something is touched, eaten, caught or carried.
 - Check the water line: waves may not wash over a pier or deck people stand on.
+
+## Before delivery (learned on episode 3, 28 Dec 2026)
+- **Close check of held things.** Checking bodies against bodies is not enough. Every held or worn prop, every arm and every loose object is measured against every head and body in every scene, and a close-up still is looked at for each held prop. A held prop sits in front of the body, never against the face.
+- **New music every episode.** Never reuse the band of an earlier episode. Each place gets its own style, played with real recorded instruments (freely licensed sound set), and the story decides the changes.
+- **Titles are researched before delivery.** Search YouTube (US) for each topic, compare view counts, use the phrase people really watch, aim for 30 to 50 characters, and tell the owner what was found and its limits.
+- **Delivery is files only** until the owner says otherwise: he uploads by hand.
