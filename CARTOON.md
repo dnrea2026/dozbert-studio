@@ -6,6 +6,7 @@ The owner wants one finished delivery, not a first version and then a repair. Do
 **Package:** 1 film of 8 to 10 minutes (1920 x 1080, 30 fps), 6 Shorts of 20 to 35 seconds (1080 x 1920, rendered upright, never cropped), 2 thumbnails, 1 text file. Files only: the owner uploads by hand.
 
 ### Gate 1. Topic and title, before the story
+- [ ] Read `machine/nextEpisode` and `machine/insights` on the monitor page first: what to repeat, what to avoid, with the numbers.
 - [ ] Search YouTube (region US, sorted by views) for the idea of the film and for each of the 6 Shorts. Note view counts, dates and channel size.
 - [ ] Use the phrase people really watch. Weak phrase (top result under about 1,000 views): change the words, or the scene.
 - [ ] Title: English, 30 to 50 characters before the extra words, funny situation first, 1 or 2 emoji, **no hashtags in the title**. It must be true for the video.
@@ -50,6 +51,14 @@ The owner wants one finished delivery, not a first version and then a repair. Do
 ### What the numbers said so far
 - 29 Dec 2026: of 6 Shorts put online within 10 minutes, the first 3 got about 1,300 views each and the other 3 got 1 to 4. One case, not proof, but a good reason to spread them out.
 - The Shorts with 1,300 views brought almost nobody to the film (5 views). The bridge from Short to film needs work.
+
+### Few viewers: weekly screening (owner's request, 29 Dec 2026)
+The scheduled task does this every Saturday. Compare Shorts with Shorts and films with films, only after 7 days online.
+- **Hardly shown:** not proof of a bad video. Film: better search phrase in the title. Short: the title rarely helps, so change the opening and the spacing of the next ones.
+- **Shown, rarely clicked:** title, then thumbnail (the owner decides on thumbnails).
+- **Clicked, left early:** the opening. No text can repair that; fix it in the next episode.
+- **Shorts busy, film quiet:** set the related video and make the Short point to an unanswered question.
+- At most 2 videos a week, one change each, only below 300 views and not growing, at most 2 tries per video. Old text is kept and the result is checked after 9 days. No deleting, no uploading again, no bought views.
 
 ### Music log
 | Episode | Main style | Lead sound |
