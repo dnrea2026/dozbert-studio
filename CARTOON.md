@@ -197,3 +197,13 @@ One change per episode, so it stays clear what helped.
 - **New music every episode.** Never reuse the band of an earlier episode. Each place gets its own style, played with real recorded instruments (freely licensed sound set), and the story decides the changes.
 - **Titles are researched before delivery.** Search YouTube (US) for each topic, compare view counts, use the phrase people really watch, aim for 30 to 50 characters, and tell the owner what was found and its limits.
 - **Delivery is files only** until the owner says otherwise: he uploads by hand.
+
+## Remakes of episodes 1 to 3 (owner's request, 29 Dec 2026)
+- The owner finds the old animation too weak and will delete the old videos himself, step by step. To save story ideas, the same stories are made again, starting with episode 1, "HIC!", with today's quality: flowing movement, small anatomy, many camera angles, detailed props, new music, ownership marks, 60 pictures per second.
+- Same core story, but new title, new thumbnail, new gags and new places, 8 to 10 minutes, so it is not the same video twice. The order is act by act; the owner sees each act before the next one.
+- Advice given: delete an old video only after its replacement is live, and keep the three episode 2 Shorts with about 1,300 views until then.
+
+### One render only (owner's request, 29 Dec 2026)
+- [ ] Before the final render, check every shot in stills: start, middle and end of each angle, plus every contact (hand on prop, prop on body, foot on ground, cloth on knee, hat on head).
+- [ ] Look at those stills at full size for things inside each other. The contact measurement (`pen`) alone is not enough, and neither is a small contact sheet.
+- [ ] Then a quick test film at low size of the whole act, and only when that is clean the 60-pictures render, once.
