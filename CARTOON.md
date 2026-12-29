@@ -38,7 +38,10 @@ The owner likes the jokes, faces and professional movement of wordless slapstick
 - [ ] **Soft, not rubbery (owner's review, 29 Dec 2026):** the bend supports the action and is noticed only when looked for. Stretch and spine curve stay moderate, swings die out within about two rounds, no constant trembling. Full flattening is kept for one or two big jokes per episode.
 - [ ] **The room answers every blow:** each step, pull, crash and landing goes on a list with time, strength and place, and every prop reacts to that list. Near things strongly and at once, far things weaker and a moment later: tables tilt, cloth flaps, plates rattle and spin out, lids hop, curtains and hanging things swing, clocks shake, doors pop open. Each has its own weight and speed, and its own sound. The camera itself never shakes.
 - [ ] **After softening, check close-ups again:** arms against the face, paws on the prop, feet on the floor. The contact check does not know the bent shape yet, so stills decide.
-- [ ] **Contrast in timing:** hold still, then explode. Impacts take 2 to 4 frames, reactions are held 15 to 30 frames. Never the same soft speed for everything.
+- [ ] **Flow, no pose-by-pose movement (owner's review, 29 Dec 2026: "stuttering, gaps between steps"):** every value moves on a smooth curve; a held pose keeps drifting towards the next one. Never a full stop between two actions.
+- [ ] **Walking and running are generated, not keyed step by step:** the feet follow the real path and speed, one foot leaves while the other still carries, the sole rolls from heel to toe, the hips rise, sway and turn with it, arms swing against the legs. Starts and stops blend in through braking heels or spinning legs.
+- [ ] **60 pictures per second** for final films and Shorts. Measure with `gap.py`: the average jump in speed stays below about 0.20, and nothing stands still.
+- [ ] **Contrast in timing stays,** but through fast and slow curves, not through pauses. A held look keeps breathing, blinking and swaying.
 - [ ] **Follow-through:** tail, ears, cheeks, belly, wings and clothes arrive later than the body.
 - [ ] **Weight:** heavy characters start and stop slowly and shake what they land on; light ones snap.
 - [ ] **Clear poses:** each joke reads as a black silhouette. No arms hanging, no two characters moving in the same rhythm.
