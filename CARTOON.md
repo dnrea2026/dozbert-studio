@@ -104,6 +104,7 @@ The scheduled task does this every Saturday. Compare Shorts with Shorts and film
 | 1 HIC! | synthetic comedy band | computer-made sounds |
 | 2 SLEEPWALKER | same synthetic band (the owner noticed, do not repeat) | computer-made sounds |
 | 3 THE REMOTE | spy swing theme, then a style per place: jump blues, bossa and ska, soul, surf rock, whistle folk, toy march, bluegrass, space disco, samba, ragtime, koto and taiko, tango, hot-club swing | baritone sax theme, real recorded instruments |
+| 1 HIC!, remake | comic little ballet in waltz time | bassoon and oboe lead, plucked strings, harp, horn; real recorded instruments |
 | 4 | must differ from all of the above, for example a brass-band parade, Balkan brass, funk, calypso or a small orchestra | choose with the story |
 
 ## Older rules (still valid where they do not differ)
@@ -207,3 +208,11 @@ One change per episode, so it stays clear what helped.
 - [ ] Before the final render, check every shot in stills: start, middle and end of each angle, plus every contact (hand on prop, prop on body, foot on ground, cloth on knee, hat on head).
 - [ ] Look at those stills at full size for things inside each other. The contact measurement (`pen`) alone is not enough, and neither is a small contact sheet.
 - [ ] Then a quick test film at low size of the whole act, and only when that is clean the 60-pictures render, once.
+
+### Remake of episode 1, state and lessons (29 Dec 2026)
+- **Act 1 is rendered (45 s, 23 angles)** and with the owner for review: garden, visitors, water cure. Next acts: scares, the upside-down cure, holding the breath until he floats, the children catch the hiccups, new places and new gags up to 8 to 10 minutes.
+- What worked: build the act, look at stills every half second, zoom into every contact, let a second checker look at three stills per angle, fix everything, then render once.
+- Faults only the zoom showed: limbs swallowed by a swelling body (move the shoulder out with the belly), teeth left over from the last face, lower lip hidden inside the jaw, a sign floating off a round barrel (put it on a small board), water that looks like glass (add foam and a wider top), a bird hovering over the belly.
+- Children stand at least 1.3 apart, or their heads touch.
+- Eyes that should be closed need to be closed a little further than "closed", or a white line stays.
+- Ordinary cost: 45 seconds of film at 60 pictures per second take about 45 minutes to render.
