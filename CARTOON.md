@@ -50,6 +50,14 @@ The owner likes the jokes, faces and professional movement of wordless slapstick
 - [ ] **Joke rhythm:** set-up, repeat, break the pattern. The pain is always harmless.
 - [ ] Before building the episode, make a 15 to 20 second movement test and let the owner approve it.
 
+### Gate 3c. Small anatomy and camera (owner's request, 29 Dec 2026)
+- [ ] **Joints:** elbows and knees bulge on the outside and crease on the inside when bent. Limbs stay round in close-up: no visible corners.
+- [ ] **Skin:** folds between the brows, over the nose, beside the smile, at the eye corners and on the belly appear with the expression and vanish again. Keep them faint on children, or they look old.
+- [ ] **Face parts move by themselves:** tongue trails behind the run and licks, nostrils sniff, both eyelids work, the mouth shape never holds still.
+- [ ] **Clothes give way:** a skirt is pushed out by the knee under it, never pierced by it. Feet of round animals stay below the belly.
+- [ ] **Camera:** 8 to 12 different angles per 15 seconds of chase: low, close face, feet, over the shoulder, from above, front, side, wide. Never twice the same in a row. Each angle glides slowly, no shake, and the cut falls on a movement.
+- [ ] Look at every angle at several moments, at full size, before the render. The mark never covers a face.
+
 ### Gate 4. Sound
 - [ ] New music for every episode, in a different style from the last one, with real recorded instruments under a free licence. A style of its own for each place.
 - [ ] **Music changes every episode (owner's rule, repeated 29 Dec 2026).** Before composing, read the music log below. New main theme, new lead instruments, new tempo range and a new main style. Nothing from an earlier `score.py` or its melodies is copied; only the playing tool is reused. No main style returns within 5 episodes. Add a line to the log before delivery.
