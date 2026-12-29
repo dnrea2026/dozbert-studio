@@ -32,6 +32,10 @@ The owner likes the jokes, faces and professional movement of wordless slapstick
 - [ ] **Every big action has five parts:** wind-up, fast action with stretch, impact with squash, overshoot, settle. The wind-up tells the viewer where to look.
 - [ ] **Force starts in the legs (owner's review, 29 Dec 2026):** before every pull, push, throw or jump the character takes a stance first. Step wide, one foot back, bend the knees, lower the hips, then act. Pulling: heels dug in and leaning back. Being pulled: feet slide or stand on the toes. Landing: knees give way. Feet are keyed on the floor, the body moves over them.
 - [ ] **The whole body is soft:** arms, legs, tail and neck bend at elbow, knee and along their length; they hang in a curve when loose, go straight and thinner when pulled tight, and ring after a jerk. No stiff sticks. This holds for every character, the three kids included.
+- [ ] **Micro life (owner's review, 29 Dec 2026: "50 percent alive" was not enough):** the skin itself bends, twists and shakes, not only the joints. Spine curves in every action; belly, cheeks, ears and whiskers ring after a stop; an impact sends a ripple through the body.
+- [ ] **One part after the other:** eyes lead, then hips, chest, head, arms, tail. Never everything on the same frame, and never two characters blinking together.
+- [ ] **Nobody freezes in a hold:** breathing follows the effort, eyes make small jumps, eyelids blink with brow and cheek, nose sniffs, toes and fingers curl, spread and grip, feathers flutter, a swallow runs down the neck.
+- [ ] **After softening, check close-ups again:** arms against the face, paws on the prop, feet on the floor. The contact check does not know the bent shape yet, so stills decide.
 - [ ] **Contrast in timing:** hold still, then explode. Impacts take 2 to 4 frames, reactions are held 15 to 30 frames. Never the same soft speed for everything.
 - [ ] **Follow-through:** tail, ears, cheeks, belly, wings and clothes arrive later than the body.
 - [ ] **Weight:** heavy characters start and stop slowly and shake what they land on; light ones snap.
