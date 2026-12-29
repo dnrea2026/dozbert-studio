@@ -216,3 +216,12 @@ One change per episode, so it stays clear what helped.
 - Children stand at least 1.3 apart, or their heads touch.
 - Eyes that should be closed need to be closed a little further than "closed", or a white line stays.
 - Ordinary cost: 45 seconds of film at 60 pictures per second take about 45 minutes to render.
+
+### Remake of episode 1: finished film (29 Dec 2026)
+- "He Can't Stop HICCUPPING!", 8:02, ten places: garden, living room, playground, kitchen, sky over the town, library, china shop, concert hall, town square, night garden. Supersedes the note that only act 1 is ready.
+- **Rhythm rule (owner, repeated):** every episode gets a new rhythm and style. This one used comic waltz time; the next one must not.
+- **Feet:** standing feet stay left and right of the body whichever way it faces, never crossed or narrow, but they are not stiff: weight moves from leg to leg, the free heel lifts, and turning takes small steps. Measure the gap between the feet over the whole film.
+- **Children's faces:** one skin over skull and jaw. No seam, no colour step.
+- **Falling things** pass in front of a face or beside it, never through a head. Look at every falling object at five moments.
+- **Stage light beams** stand behind the characters, or they tint faces with hard edges.
+- **Render time:** 1080p at 60 pictures per second takes about 9 hours for 8 minutes, and about 3 more for six Shorts. Say this to the owner at the start.
