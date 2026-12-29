@@ -30,6 +30,8 @@ The owner wants one finished delivery, not a first version and then a repair. Do
 ### Gate 3b. Acting and movement quality (owner's request, 29 Dec 2026, from episode 4 on)
 The owner likes the jokes, faces and professional movement of wordless slapstick series. Learn the craft, never copy their characters, stories, designs or sounds.
 - [ ] **Every big action has five parts:** wind-up, fast action with stretch, impact with squash, overshoot, settle. The wind-up tells the viewer where to look.
+- [ ] **Force starts in the legs (owner's review, 29 Dec 2026):** before every pull, push, throw or jump the character takes a stance first. Step wide, one foot back, bend the knees, lower the hips, then act. Pulling: heels dug in and leaning back. Being pulled: feet slide or stand on the toes. Landing: knees give way. Feet are keyed on the floor, the body moves over them.
+- [ ] **The whole body is soft:** arms, legs, tail and neck bend at elbow, knee and along their length; they hang in a curve when loose, go straight and thinner when pulled tight, and ring after a jerk. No stiff sticks. This holds for every character, the three kids included.
 - [ ] **Contrast in timing:** hold still, then explode. Impacts take 2 to 4 frames, reactions are held 15 to 30 frames. Never the same soft speed for everything.
 - [ ] **Follow-through:** tail, ears, cheeks, belly, wings and clothes arrive later than the body.
 - [ ] **Weight:** heavy characters start and stop slowly and shake what they land on; light ones snap.
