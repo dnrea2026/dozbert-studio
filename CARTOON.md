@@ -52,6 +52,13 @@ The owner likes the jokes, faces and professional movement of wordless slapstick
 - [ ] **Music changes every episode (owner's rule, repeated 29 Dec 2026).** Before composing, read the music log below. New main theme, new lead instruments, new tempo range and a new main style. Nothing from an earlier `score.py` or its melodies is copied; only the playing tool is reused. No main style returns within 5 episodes. Add a line to the log before delivery.
 - [ ] Loudness about -15 LUFS, peak under -1 dB. No accidental silence; a silent joke keeps a faint sound.
 
+### Gate 4b. Ownership marks (owner's request, 29 Dec 2026)
+- [ ] Quiet mark "TIGOOF by Dinar Animation" through the whole film and every Short, in a new corner or edge in each shot, never over a face. In Shorts it stays away from the buttons and the text at the bottom.
+- [ ] The name is also part of the picture: printed on at least one thing in every place (shop sign, box, fridge, ball, clock).
+- [ ] Opening line "A Dinar Animation Cartoon" with the title, about 1.5 seconds, over moving action, after the first laugh.
+- [ ] End card of about 4.5 seconds on long films only: Directed by Dinar; Story, animation and music by Dinar Animation; copyright line. No end card in Shorts, they must loop. Never the names of the children.
+- [ ] After the final render make the fingerprint of every video and give it to the owner with the source backup, before he uploads.
+
 ### Gate 5. Only now: final render
 - [ ] Render in short pieces that can be resumed. Look at a contact sheet while it runs; stop early if something is wrong.
 - [ ] Do not change scene files during the render.
@@ -117,7 +124,7 @@ Set by the owner on 26 Dec 2026. They apply to the long cartoons, not to the dai
 4. **Every 15 to 20 seconds:** a new place, a new surprise or a bigger version of the running gag.
 5. **Before each change of place:** end on an open question (a door opens, somebody falls out of frame).
 6. **Keep the promise** of the title and thumbnail in the first 10 seconds.
-7. **Ending:** last joke, then stop. No long credits.
+7. **Ending:** last joke, then the end card of about 4.5 seconds, nothing longer.
 8. Check the first 10 seconds on their own, as stills and as a separate clip, before the full render.
 After publishing, read the audience retention and write down where people leave. Fix that in the next episode.
 
