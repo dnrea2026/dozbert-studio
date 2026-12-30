@@ -247,3 +247,6 @@ One change per episode, so it stays clear what helped.
 - Hiccup titles with millions of views in the last weeks name who has it and what goes wrong: "X got the HICCUPS!" (2.1M and 1.1M). "Gone Wrong" worked for a small 3D cartoon (296K). "Silent comedy" and "No dialogue" in the title: mostly under 200 views; keep those words in the tags.
 - Own channel: a command or danger in the title did best ("Save the Vases!" 1,421; "Don't Touch the Giant Cake!" 1,376). Long films had 6 to 14 views: the Shorts must lead to them.
 - These are patterns, not proof: channel size matters more than wording.
+
+### Title rule (owner, 31 Dec 2026, permanent)
+Every title, film and Shorts, starts with the series name: `TIGOOF: <funny situation> <emoji>`. Done on 31 Dec 2026 for all 21 public videos. Keep the part after the name short, so the joke is still readable on a phone. The tag `tigoof` goes on every video.
