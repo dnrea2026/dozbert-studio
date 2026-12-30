@@ -225,3 +225,10 @@ One change per episode, so it stays clear what helped.
 - **Falling things** pass in front of a face or beside it, never through a head. Look at every falling object at five moments.
 - **Stage light beams** stand behind the characters, or they tint faces with hard edges.
 - **Render time:** 1080p at 60 pictures per second takes about 9 hours for 8 minutes, and about 3 more for six Shorts. Say this to the owner at the start.
+
+### Owner's review of the remake (30 Dec 2026): not approved yet
+- **PERMANENT RULE: no Shorts before the owner has approved the long film.** Order: long film, his review, fixes, his "yes", only then the Shorts. This replaces every earlier line that renders both together.
+- The film was called clean too early. The checks looked at figures, not at hands and held things. He found 13 places: hands inside a gift box and a vase, a glass, bowl, pepper mill and plates floating beside the hands, rope not in the paws, cymbals through paws, a hand through the ukulele, a chandelier through arms, arms through a blanket.
+- **Held things:** every prop has grip points on its surface. The hands go to those points, with the palm against the surface. Measure hand to surface: no gap over 2 cm, no depth over 1.5 cm.
+- **Walking arms:** they hang and swing beside the body, opposite to the legs, with a loose elbow. Never both stretched forward ("zombie").
+- **Search the whole film by measurement,** several times a second, for every prop, limb and body against every head, body, limb and hand, before anyone says "clean".
