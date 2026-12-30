@@ -232,3 +232,9 @@ One change per episode, so it stays clear what helped.
 - **Held things:** every prop has grip points on its surface. The hands go to those points, with the palm against the surface. Measure hand to surface: no gap over 2 cm, no depth over 1.5 cm.
 - **Walking arms:** they hang and swing beside the body, opposite to the legs, with a loose elbow. Never both stretched forward ("zombie").
 - **Search the whole film by measurement,** several times a second, for every prop, limb and body against every head, body, limb and hand, before anyone says "clean".
+
+### How held things are built and checked (30 Dec 2026)
+- A prop is placed in a frame on the character's already bent body; then the hand is solved onto the prop's surface; never the other way round.
+- An arm passes in front of or over an instrument, never through it. Things that fly or are put away are steered around heads and bodies.
+- Before any film is made, a measuring pass (step 0.15 to 0.3 s) runs over every act and lists each prop, hand and arm that goes into a head, body or prop. Every entry is fixed or looked at full size.
+- Order of work: measuring pass, stills of every hold, small test film (768 px, 12 fps, with sound), owner's approval, one full render, and only then Shorts.
