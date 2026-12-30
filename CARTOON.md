@@ -242,3 +242,8 @@ One change per episode, so it stays clear what helped.
 ### Status (30 Dec 2026)
 - Episode 1 "HIC!" remake: test film approved by the owner, full film and six Shorts delivered. Next: remake of episode 2 with a new rhythm (not a waltz), in the same order of work.
 - A long render stops when the session goes idle. Stay in the turn until it is done; finished chunks are kept.
+
+### Title evidence, US search, 31 Dec 2026
+- Hiccup titles with millions of views in the last weeks name who has it and what goes wrong: "X got the HICCUPS!" (2.1M and 1.1M). "Gone Wrong" worked for a small 3D cartoon (296K). "Silent comedy" and "No dialogue" in the title: mostly under 200 views; keep those words in the tags.
+- Own channel: a command or danger in the title did best ("Save the Vases!" 1,421; "Don't Touch the Giant Cake!" 1,376). Long films had 6 to 14 views: the Shorts must lead to them.
+- These are patterns, not proof: channel size matters more than wording.
