@@ -238,3 +238,7 @@ One change per episode, so it stays clear what helped.
 - An arm passes in front of or over an instrument, never through it. Things that fly or are put away are steered around heads and bodies.
 - Before any film is made, a measuring pass (step 0.15 to 0.3 s) runs over every act and lists each prop, hand and arm that goes into a head, body or prop. Every entry is fixed or looked at full size.
 - Order of work: measuring pass, stills of every hold, small test film (768 px, 12 fps, with sound), owner's approval, one full render, and only then Shorts.
+
+### Status (30 Dec 2026)
+- Episode 1 "HIC!" remake: test film approved by the owner, full film and six Shorts delivered. Next: remake of episode 2 with a new rhythm (not a waltz), in the same order of work.
+- A long render stops when the session goes idle. Stay in the turn until it is done; finished chunks are kept.
