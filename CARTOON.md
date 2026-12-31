@@ -263,3 +263,5 @@ The first test film passed the old check and still had hands that did not meet, 
 - When the owner's notes are fixed and both checks are clean, render the final film directly, without another test film.
 
 Music log, episode 4: Balkan brass (trumpets, clarinet, tuba, accordion), hijaz mode. Do not repeat it in episode 5.
+
+**Third contact check (thin panels):** cloth, box sides and boards are thinner than the limits of the first two checks, so a beak could come through a table cloth unseen. Check every vertex of every person against panels under 10 cm thick, then look at the hits at full size.
