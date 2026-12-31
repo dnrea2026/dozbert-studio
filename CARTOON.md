@@ -250,3 +250,16 @@ One change per episode, so it stays clear what helped.
 
 ### Title rule (owner, 31 Dec 2026, permanent)
 Every title, film and Shorts, starts with the series name: `TIGOOF: <funny situation> <emoji>`. Done on 31 Dec 2026 for all 21 public videos. Keep the part after the name short, so the joke is still readable on a phone. The tag `tigoof` goes on every video.
+
+### Contact gate (owner's notes on episode 4, 31 Dec 2026, permanent)
+The first test film passed the old check and still had hands that did not meet, a prop inside a prop, and a curtain inside a roast. The old check only looked at people. Before every render, both checks run over every scene, at least five times a second:
+1. **People check:** heads, bodies, arms and hands against each other and against props.
+2. **Thing check:** every moving prop against every other prop and the set; people against the real shape of each prop; every hand that carries or holds must be within 1 cm of a surface.
+- **Anything that should touch, touches:** holding hands is one shared point for both hands. Carried things rest on the hands, feet press buttons, lids sit on heads, stamps stop at the skin.
+- **Anything that should not touch, clears:** flaps and curtains are pushed by the shape that passes, a carrier walks around bushes, posts and people, never through them.
+- **Nothing hangs or balances without a visible reason:** use a rope, a hand or a stand.
+- **Scene cuts:** poses change exactly at the cut, never blended across it.
+- After the checks, look at a sheet with one picture every 1.25 seconds of the whole film. Numbers alone are not enough.
+- When the owner's notes are fixed and both checks are clean, render the final film directly, without another test film.
+
+Music log, episode 4: Balkan brass (trumpets, clarinet, tuba, accordion), hijaz mode. Do not repeat it in episode 5.
