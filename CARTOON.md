@@ -280,3 +280,6 @@ Music log, episode 4: Balkan brass (trumpets, clarinet, tuba, accordion), hijaz 
 - Stories planned for the three kids: the boy in the red hoodie turns into a giant magnet (funk); the inventor girl's robot vacuum swallows everything (electro swing); the little one in the frog suit raises a giant baby bird (calypso). Order: owner decides.
 - US search, 1 Jan 2027: giant magnet, seven top videos 7K to 39K views, mostly simple cartoons; robot vacuum 5K to 35K; giant duckling one video 538K, but "thinks he is mom" titles under 100.
 - Never show a magnet being swallowed or put in the mouth.
+
+### No test film (owner's rule, repeated 2 Jan 2027, permanent)
+The first film the owner receives is the final one: Full HD, 60 pictures a second. No preview film is sent. All checking happens here before the render: the three contact checks and a sheet with one picture every 1.25 seconds. If the owner has no notes, go straight to the Shorts; if he has, render only the changed chunks again.
