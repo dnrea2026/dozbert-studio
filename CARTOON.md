@@ -273,3 +273,10 @@ Music log, episode 4: Balkan brass (trumpets, clarinet, tuba, accordion), hijaz 
 **Playlist:** public playlist "TIGOOF Full Episodes | Funny 3D Cartoons", id `PLR_O-tmXLGHo`. Add every new long film at position 0 once it is public. Long films only, no Shorts.
 
 **Owner's decision, 1 Jan 2027:** no more remakes of old episodes. Every next episode is a new story. Episode 5 is next. This replaces the section "Remakes of episodes 1 to 3".
+
+### Rolling lead (owner's rule, 1 Jan 2027, permanent)
+- The lead changes every episode. Episodes 1 to 4 were led by the tiger; episodes 5, 6 and 7 are led by one of the three kids each, then the tiger or the goose, and round again.
+- The lead has the goal, the most screen time, the thumbnail and the title. The others help, or make it worse. The tiger stays in every episode as a side character.
+- Stories planned for the three kids: the boy in the red hoodie turns into a giant magnet (funk); the inventor girl's robot vacuum swallows everything (electro swing); the little one in the frog suit raises a giant baby bird (calypso). Order: owner decides.
+- US search, 1 Jan 2027: giant magnet, seven top videos 7K to 39K views, mostly simple cartoons; robot vacuum 5K to 35K; giant duckling one video 538K, but "thinks he is mom" titles under 100.
+- Never show a magnet being swallowed or put in the mouth.
