@@ -67,7 +67,7 @@ The owner likes the jokes, faces and professional movement of wordless slapstick
 - [ ] Quiet mark "TIGOOF by Dinar Animation" through the whole film and every Short, in a new corner or edge in each shot, never over a face. In Shorts it stays away from the buttons and the text at the bottom.
 - [ ] The name is also part of the picture: printed on at least one thing in every place (shop sign, box, fridge, ball, clock).
 - [ ] Opening line "A Dinar Animation Cartoon" with the title, about 1.5 seconds, over moving action, after the first laugh.
-- [ ] End card of about 4.5 seconds on long films only: Directed by Dinar; Story, animation and music by Dinar Animation; copyright line. No end card in Shorts, they must loop. Never the names of the children.
+- [ ] End card of 8 seconds on long films only (YouTube end screen needs at least 5; keep bottom left and bottom right free for the video box and the subscribe button): Directed by Dinar; Story, animation and music by Dinar Animation; copyright line. No end card in Shorts, they must loop. Never the names of the children.
 - [ ] After the final render make the fingerprint of every video and give it to the owner with the source backup, before he uploads.
 
 ### Gate 5. Only now: final render
