@@ -271,3 +271,5 @@ Music log, episode 4: Balkan brass (trumpets, clarinet, tuba, accordion), hijaz 
 **Long film description:** always add a chapter list in English (first line 0:00, one line per act). Check after every upload: title and description language English, tags filled, not made for kids, custom thumbnail, film public before the Shorts.
 
 **Playlist:** public playlist "TIGOOF Full Episodes | Funny 3D Cartoons", id `PLR_O-tmXLGHo`. Add every new long film at position 0 once it is public. Long films only, no Shorts.
+
+**Owner's decision, 1 Jan 2027:** no more remakes of old episodes. Every next episode is a new story. Episode 5 is next. This replaces the section "Remakes of episodes 1 to 3".
