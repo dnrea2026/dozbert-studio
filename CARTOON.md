@@ -283,3 +283,6 @@ Music log, episode 4: Balkan brass (trumpets, clarinet, tuba, accordion), hijaz 
 
 ### No test film (owner's rule, repeated 2 Jan 2027, permanent)
 The first film the owner receives is the final one: Full HD, 60 pictures a second. No preview film is sent. All checking happens here before the render: the three contact checks and a sheet with one picture every 1.25 seconds. If the owner has no notes, go straight to the Shorts; if he has, render only the changed chunks again.
+
+Music log, episode 5: electro swing in C minor, about 124 to 140 bpm (clarinet, muted trumpet, honky-tonk piano, upright bass, trombone over a dance beat; harp and celesta for the tender parts). Do not repeat it in episode 6.
+**Episode 5 status (2 Jan 2027):** "Her Robot Vacuum Went CRAZY!", lead: the inventor girl. Ten acts, 8:24, all three contact checks and 1.25 s sheets passed before the render; final Full HD 60 fps render running. Lesson: issue long waits one call at a time, parallel sleeps run at the same moment.
