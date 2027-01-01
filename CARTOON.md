@@ -269,3 +269,5 @@ Music log, episode 4: Balkan brass (trumpets, clarinet, tuba, accordion), hijaz 
 **Episode 4 status:** film approved by the owner, six Shorts and texts delivered. The owner uploads by hand.
 
 **Long film description:** always add a chapter list in English (first line 0:00, one line per act). Check after every upload: title and description language English, tags filled, not made for kids, custom thumbnail, film public before the Shorts.
+
+**Playlist:** public playlist "TIGOOF Full Episodes | Funny 3D Cartoons", id `PLR_O-tmXLGHo`. Add every new long film at position 0 once it is public. Long films only, no Shorts.
