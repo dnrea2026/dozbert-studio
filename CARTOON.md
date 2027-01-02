@@ -286,3 +286,9 @@ The first film the owner receives is the final one: Full HD, 60 pictures a secon
 
 Music log, episode 5: electro swing in C minor, about 124 to 140 bpm (clarinet, muted trumpet, honky-tonk piano, upright bass, trombone over a dance beat; harp and celesta for the tender parts). Do not repeat it in episode 6.
 **Episode 5 status (2 Jan 2027):** "Her Robot Vacuum Went CRAZY!", lead: the inventor girl. Ten acts, 8:24, all three contact checks and 1.25 s sheets passed before the render; final Full HD 60 fps render running. Lesson: issue long waits one call at a time, parallel sleeps run at the same moment.
+
+### Owner's notes on episode 5 (2 Jan 2027, permanent)
+- He found seven faults that the checks had listed or could have listed: hands beside the tail instead of around it, a trunk mouth through the floor, a carpet and a train that do not go into the mouth along its axis, a girl whose hands, shoes and dial share one place, a cause nobody can read (why the robot broke). Never wave away a "thing in the set" line of find2 as small: floors count.
+- **Cause gate:** for every turn of the story, one clear picture shows who did what and what it did. If it needs explaining, stage it again.
+- **Swallowing:** the thing lines up with the axis of the mouth, is narrower than the rim when it gets there, and goes in from the front end.
+- **Funnier (from episode 6 on):** his remark is that episode 5 is not funny enough. Before animating, write a joke list: at least one real laugh every 8 to 10 seconds, each with set-up, surprise and a topper; running jokes that come back three times bigger; faces held long enough to read; fewer shots that only explain. Cut any act that has no big laugh.
